@@ -132,7 +132,7 @@ jobs:
       - name: Display structure of downloaded files
         run: ls -R
       - name: Add ${{ matrix.os-version }} release
-        uses: smeinecke/apt-repo-action@v2.1.4
+        uses: smeinecke/apt-repo-action@v2.2.1
         with:
           github_token: ${{ github.token }}
           repo_supported_arch: |
@@ -163,7 +163,7 @@ jobs:
       - name: Display structure of downloaded files
         run: ls -R
       - name: Add ${{ matrix.os-version }} release
-        uses: smeinecke/apt-repo-action@v2.1.4
+        uses: smeinecke/apt-repo-action@v2.2.1
         with:
           github_token: ${{ github.token }}
           repo_supported_arch: |
