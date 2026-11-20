@@ -25,7 +25,7 @@ jobs:
       options: --privileged --device /dev/fuse
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: Set env
         if: startsWith(github.ref, 'refs/tags/')
         run: echo "VERSION_TAG=${GITHUB_REF#refs/*/}" >> $GITHUB_ENV
@@ -33,7 +33,7 @@ jobs:
         if: github.event.inputs.version_tag != ''
         run: echo "VERSION_TAG=${{ github.event.inputs.version_tag }}" >> $GITHUB_ENV
       - name: Cache build
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: |
             cache
@@ -46,7 +46,7 @@ jobs:
           DEB_FLAVOR: "${{ matrix.os-version }}"
           DEB_HOST_ARCH: "${{ matrix.arch }}"
       - name: Upload deb files
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: "packages-${{ matrix.os-version }}-${{ matrix.arch }}"
           path: ./*.deb
@@ -64,7 +64,7 @@ jobs:
       options: --privileged --device /dev/fuse
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: Set env
         if: startsWith(github.ref, 'refs/tags/')
         run: echo "VERSION_TAG=${GITHUB_REF#refs/*/}" >> $GITHUB_ENV
@@ -72,7 +72,7 @@ jobs:
         if: github.event.inputs.version_tag != ''
         run: echo "VERSION_TAG=${{ github.event.inputs.version_tag }}" >> $GITHUB_ENV
       - name: Cache build
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: |
             cache
@@ -85,7 +85,7 @@ jobs:
           DEB_FLAVOR: "${{ matrix.os-version }}"
           DEB_HOST_ARCH: "${{ matrix.arch }}"
       - name: Upload deb files
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: "packages-${{ matrix.os-version }}-${{ matrix.arch }}"
           path: ./*.deb
@@ -97,20 +97,20 @@ jobs:
       - build-buster
     steps:
       - name: debian-packages
-        uses: actions/upload-artifact/merge@v4
+        uses: actions/upload-artifact/merge@v7
 
   add_release:
     name: Add package to release
     needs: merge-artefacts
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/download-artifact@v4.1.7
+      - uses: actions/download-artifact@v8
         with:
           name: merged-artifacts
       - name: Display structure of downloaded files
         run: ls -R
       - name: Release
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v3
         if: startsWith(github.ref, 'refs/tags/')
         with:
           files: ./*.deb
@@ -126,7 +126,7 @@ jobs:
         os-version: [ "bullseye", "bookworm"]
         arch: ["amd64", "arm64"]
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: "packages-${{ matrix.os-version }}"
       - name: Display structure of downloaded files
@@ -157,7 +157,7 @@ jobs:
         os-version: ["buster"]
         arch: ["amd64"]
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: "packages-${{ matrix.os-version }}"
       - name: Display structure of downloaded files
