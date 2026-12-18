@@ -2,35 +2,44 @@
 Hash: SHA512
 
 Codename: buster
-Date: Thu, 28 Nov 2024 03:00:46 UTC
-Architectures: amd64
+Date: Fri, 18 Dec 2026 23:00:42 UTC
+Architectures: amd64 arm64
 Components: main
 Description: greensec/bacula-fork-deb-build
 MD5Sum:
  9bd03ac6b2a6fb48da5cfd5fad956386 29561 main/binary-amd64/Packages
  6d7bcb6dfe34c88a0df28a22bb5b5381 5991 main/binary-amd64/Packages.gz
  c8a7ecec259dd151e51787e177ff1422 80 main/binary-amd64/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-arm64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-arm64/Packages.gz
+ dd785320eacc9760d45287a982aedaa2 80 main/binary-arm64/Release
 SHA1:
  942d0098baa48fdda716f9b244a3977216dfcefa 29561 main/binary-amd64/Packages
  397b20043314d0fab362941347eb2892e42a86fb 5991 main/binary-amd64/Packages.gz
  6ecbe32ac4e26453096e4d1b31561813d8ef7052 80 main/binary-amd64/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-arm64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-arm64/Packages.gz
+ bb968a24519d5a7a32c087ca673d30558f83ec97 80 main/binary-arm64/Release
 SHA256:
  1dfa8c77fcc6e3a15ff5a33805fc6e0ea747f8c58d1fa119711098fd4e9b9a25 29561 main/binary-amd64/Packages
  c4d951ed055132b0866b4ab8cfe3fdbefddd562dc85ee116ee338e87bbe3db1f 5991 main/binary-amd64/Packages.gz
  084ef64666deb6f4717d923bb0fb38510ac8b1d20eb1446fe10b003809be8b75 80 main/binary-amd64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-arm64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-arm64/Packages.gz
+ 2fcfdccdf0714452b84f43ce57726101771352df8b734d7cd868dce8b5a3a091 80 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE2ULbBj4dMU0J5fOKN2B/7oh8UgYFAmdH3N4ACgkQN2B/7oh8
-UgbsaA/+K+4XD4AOi0H90lR/50SBa2HcZgKmG8tjK6+LVAmQaMMZEF4Lzj9Bbuvv
-5+00NvSe1cEYGzlRQzBaa2Nhj88NV2QzX5X7y/gVTbw413xqHLZiSi8LdScTroi+
-o/KUFgS/z7KiP9thr/xGMs8nMEJd0L04AFCy6e7QYIXbJvondE9/Kb0RP/tnE+2S
-AOW8AkvpH9FLOFMlp6YnSOhLwGYEC9wztUIHJDjFL6RYygLGpx2l2TNDdAZOGL1v
-UOILSuXFZZdI1KVbT2QW2/ML3fJktbupQIM6td0F1zNym9fjJiri51ixdGEumunL
-yJ0WrjBEGOn/Yl4ZC3DGgMZRDZcdzLFMsiVCobGlP5ivtFFnbMOxhFSmHQyzCAnX
-S2ByhbI3ZcNLjYoz+3ctmrBp5AAI2PTZ9OATFV96DJMP42GzsjXQSbO8QlPpOFV9
-HVd6t5FydJ8egZJEs4Yx8Lsh7UJkOKBtuWAQFd4qRei74x5+fkC7mXPz2rKhoAU0
-+WhvkO1rVpxOuk/EVyb+YqbScVEpujjmtbA3fa/H3zmn9++d2fBVjsKwJ2e+bS5h
-u5184TU217X6h9COtoofsa52AQ58H9gwcVqz6GdJpBPwao2Nq2plrnXsOz3TcaE8
-mslMDduQiesOU6PT+GH5jK735Om7d6WwIPaHyKohTqDE4+WHhgA=
-=symh
+iQIzBAEBCgAdFiEE2ULbBj4dMU0J5fOKN2B/7oh8UgYFAmsluxoACgkQN2B/7oh8
+UgbTYw/9HEpZqZaDvm97vh+mjx6eJO00NmAFaQpMKvAZC9NAtaX2tjugP1SeXlMX
+lBt60/hnk7i7LvrJMnT4N3Rmy1dTOGYH9xQhq2GZZvQuyQmteKf96747tAbL+Xch
+9ytA7djpnn3ig2/yKIyVCYSBSGwjHNuS60b7cJyPeQpq8K5Mdt9Ik039WLHdZPdG
+Ad5C8hXJLN/17mhIWsILsMiYfx0NUPR8NRgC57I9UFfFAg1vgr/7rHn4yPvIRp7U
+hCW/KoVP8TPNvSLjOFhei9j+r+VcA04xbpWVHV+wKONUPlPCzOKaNf+uzFWHX5zo
+y7V8yyrOyTHchXjVX+b7uE3EBcGeln6Mg+hNG32Bp1xCLIKhc0dkVP64txIolIR3
+CGxeWY9hbAyLouBVA+dYLB5sOyi7V3oOajcP7690k+lsfqyAtNDbrefMvSAwtDSu
+eGX5BCIULpwprp/wO9TULEmhiqjmFcSDZ7rFuv53SH2uMEProvZu2kAslveu50sG
+0Ns4jU4b8QiPuME3S5KIWgftzsWRGelRwUkmdT2yUMZjPFlLIUzEGJ3ZjxNW992v
+fHq0Oy0xC59PfHjkxWboE1JB1bcjdQigfIpQb7qasK31IOwp8dttkBWzYHkRoCQS
+H/zgAo3ttFdDEAuKTfFNf4blbWGFfVkNvWLPFxdXuIe1vDEGyiA=
+=0g+i
 -----END PGP SIGNATURE-----
