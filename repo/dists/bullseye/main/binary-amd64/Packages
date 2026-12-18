@@ -9,9 +9,9 @@ Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos_26.0.0-bullseye_amd64.deb
 Size: 63916
-SHA256: d711038c1605bb04233a5a37f0434c1bb46367c1c3a9dd0a7c3c091d89d5de26
-SHA1: 3ee01ecc37df7b085df6d2e7689e4272bcf2a0e1
-MD5sum: b707249fd25e3673622075a40946c137
+SHA256: 0c7b3866b7d36813f1efc1b42a4b7b20359c58d95a9fc3495ac0737eccb6fe26
+SHA1: 59b5882637466fcbe092fdf73cbd757c7c347f8c
+MD5sum: d9316860c1c20e8acd42f5fe60b5ffdd
 Description: Backup Archiving Recovery Open Sourced - metapackage
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -38,10 +38,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-bconsole_26.0.0-bullseye_amd64.deb
-Size: 172648
-SHA256: e5a6a327ab0ced32cf27a8fcabf05f5e2403414c0637d3112a49a250b414d893
-SHA1: e280afa400bcc68b778e4b4bc78be80ffe2af4b0
-MD5sum: 608e355ae86739d39e9cb7937ebace2d
+Size: 172632
+SHA256: 1dbce258b7a595a3ac7e94e2f795b3256b3987303093661d2a64c60591c32b49
+SHA1: 6975a31e53af5977835c0a0fce03331b0c6ca9d3
+MD5sum: 2792847154fe3cf33fae366e8c4cb42c
 Description: Backup Archiving Recovery Open Sourced - text console
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -63,10 +63,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-client_26.0.0-bullseye_amd64.deb
-Size: 63748
-SHA256: 3ba9a4e93d5dee2446d7ef584a74d520c00a97deda89cff0041359e121045563
-SHA1: 0dfbf2e864f6df24e3dc4b904bb2fd112071b230
-MD5sum: 5fdcf842069e5af8d42742b2456c5b1f
+Size: 63736
+SHA256: 31a8e0907eea29b98a62b91310ee9e6068d86ee89997774b142b1e0c167c0421
+SHA1: 427156a259b09078c4c0b06a55777b4e3e39f031
+MD5sum: c34144a3b44001094c07e8ca9a5b2d59
 Description: Backup Archiving Recovery Open Sourced - client metapackage
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -87,10 +87,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-common_26.0.0-bullseye_amd64.deb
-Size: 930740
-SHA256: 150994af146746f40a521d95d30d4c73508bf5264e5e55fdd050e1b8230d0449
-SHA1: 074187934010835b5a14ed582bd9e44ca8d79ded
-MD5sum: 1d6dd23abc5e2167d06b4e2518a6d4f2
+Size: 930640
+SHA256: 9b835f52a7750808560323aa48fe4c1150e5baf31a831e4b2e0f3ae78c975666
+SHA1: e7b013e8eab282b8dc36d1f2593210ac4a2a48d6
+MD5sum: f8c6ecbce67d0895a026f007a020418e
 Description: Backup Archiving Recovery Open Sourced - common files
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -109,10 +109,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-contrib-director-python-plugins_26.0.0-bullseye_amd64.deb
-Size: 66004
-SHA256: 2120a2a9275e152905fc4e803de31f467aacd9f9d6b5a6c298d65b964939cfce
-SHA1: 76bf73d3270a983a2164fb38a77998f15dfc3e3f
-MD5sum: 4817eae14470711e207c9da83e1d1c34
+Size: 66032
+SHA256: e8efcd389cbb9eb5c5ea87e430d961164a25a5765791c06efb925c5220c6f302
+SHA1: dd7e5f1e50e790518d6dcf25c12d023348ffd778
+MD5sum: 70395dc399b97ca9ecc4a61a84658a10
 Description: Backup Archiving Recovery Open Sourced - contributed Director plugins
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -131,10 +131,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-contrib-filedaemon-python-plugins_26.0.0-bullseye_amd64.deb
-Size: 85700
-SHA256: cd4819b129a7f4e475740722938ae44de5e042cef11bc1d83e43b46cd0ca482e
-SHA1: 2a3112a858396a986841dda0b3739ba9a2e96f8a
-MD5sum: f61be93acef6295a55d69eacc4595154
+Size: 85704
+SHA256: 05565af8289dafcb1050492b13a27f2935766284765e7a58d577183518f46b0e
+SHA1: 8feccf124341ac52cd8de89e0c7cd8280bf8a145
+MD5sum: af801c60546bd1fc5553e3dda4d23a7d
 Description: Backup Archiving Recovery Open Sourced - contributed File Daemon plugins
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -154,9 +154,9 @@ Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-contrib-tools_26.0.0-bullseye_amd64.deb
 Size: 79960
-SHA256: 9fd6ba4313d61ce3e1f71b83ba2dfe7062923f5c7c56496a38df3db3ceb27a95
-SHA1: a730dad94e9f79c4cd245e835c173634defca7ad
-MD5sum: 8cc7fee59516932ca03f1629735c9edb
+SHA256: fa236c2be3dad86343356538cbe442a8a1130bcf5cb7ea15416a1aa3a8ec80fb
+SHA1: 2f7f9c739564d74021bf8b6c52415ca74f4e29d2
+MD5sum: 407be247471598e466f2b0585b426289
 Description: Backup Archiving Recovery Open Sourced - contributed tools
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -175,10 +175,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-database-common_26.0.0-bullseye_amd64.deb
-Size: 163348
-SHA256: 2259a9b678b0c8bebfccf0e801a464d73b97f93da5d7355c2444bacb02f5d60f
-SHA1: 4f430a52b724697821199c07ec856fbc2fac1e1c
-MD5sum: 9a1459582af643b77b609c9e8b613d20
+Size: 163372
+SHA256: c4ec9ace2165c73cd2ca1ce82018621473991c3970d75c0081ab5e205ab0283f
+SHA1: 140f738c4a5ba6672738cd32faf31282ffb4ee77
+MD5sum: 5bdfe146f31d495f6c669e9eaf461953
 Description: Backup Archiving Recovery Open Sourced - common catalog files
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -199,10 +199,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-database-postgresql_26.0.0-bullseye_amd64.deb
-Size: 74064
-SHA256: 2d4e5406bc3dedb9c80c8c12fe1868befe629ee24b6fd2268fcb43aaa0653a11
-SHA1: 7c6c73bce7388161a84b262c00b562820e05bb79
-MD5sum: 2bdd06fb61244acb6247c6b0dc7dac36
+Size: 74060
+SHA256: eaf859609590226764256e2970d414408501b03c1fa13efc7feebb019d5d30c6
+SHA1: 3c7aae9ac5caaa2328c63d4d91c79e1bbdc1c0ac
+MD5sum: f89ceb5ed83ced7ac6b86673413e3828
 Description: Backup Archiving Recovery Open Sourced - PostgreSQL backend
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -223,10 +223,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-database-tools_26.0.0-bullseye_amd64.deb
-Size: 291084
-SHA256: 4f835e822214f9c76429d2ff0a6337bd6066a415a2cf493fe70a27399cfd977d
-SHA1: 6f84fc0df2b449f27d4ca5a07c2d89d3b2249ed2
-MD5sum: 2226eeb13d1b576ccbc27507d66b5070
+Size: 290968
+SHA256: 451e552d3a5ddeaff4be26c885e327e6e6d38a5cc9d13793959d368e2044c5bd
+SHA1: 1e7abff554541f02db5fc59ae8c9277585248e11
+MD5sum: a667890bb352274249bed4c84620939d
 Description: Backup Archiving Recovery Open Sourced - database tools
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -248,10 +248,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-director_26.0.0-bullseye_amd64.deb
-Size: 612568
-SHA256: 908bbe7f7a0bada1795b9ef480f45bdaa7e15923ee58e9e5a73cd737c61c371a
-SHA1: 8cc19601a6de0399efd5545ffff08f96273b563f
-MD5sum: 4b4dfcc9c63b4355e827897e3652cde5
+Size: 612564
+SHA256: 4f59ca29e03c69adce81f7444be813f1c523b63fc7f456b7c404bc7d2f34137a
+SHA1: 68d2434deac584909dccb535182397d7f1bba8f0
+MD5sum: f91fc1f30cbe3f86ffb2aa93acbfcfa8
 Description: Backup Archiving Recovery Open Sourced - director daemon
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -274,10 +274,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-director-python-plugins-common_26.0.0-bullseye_amd64.deb
-Size: 65912
-SHA256: 165b231c96622ebdf7bdf172b368458c2144a3e6732af11715a4abf8e6c027ab
-SHA1: 6ba0704e6d9ae9e2e6dee5e0f0189117af5c9c45
-MD5sum: 27110f0ffa115fd9ac35dee1cf8c9284
+Size: 65920
+SHA256: fe5b01e865b01000088d4449e19e25a3f64a06341eb87582d03a1dd88feb4039
+SHA1: bb033c73b0cb301dd5ddc56d0d2e4b38b5f7c273
+MD5sum: a1bb473218388d3694dc562b671a8b52
 Description: Backup Archiving Recovery Open Sourced - director Python plugin common files
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -324,10 +324,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-director-python3-plugin_26.0.0-bullseye_amd64.deb
-Size: 87992
-SHA256: acb3f7df85f8248bcac9be3ace05c6902a30986e15ae521e850d085d3f4535cf
-SHA1: 399b5d89a50a54ffc3565ca7a397ed664fdec92c
-MD5sum: 5914d26f8c126558612e6b90ec0345f2
+Size: 88060
+SHA256: 92124db638ce82fe3c8daa9cdd1e20c0a046ab4ada5ee0d8d3d9c8a5d2a209ee
+SHA1: 80f82c29853bdae0a1a8f20f63739cd5abf5892c
+MD5sum: 3695f5ec2324ccc7d350d354ea178dfa
 Description: Backup Archiving Recovery Open Sourced - director Python plugin
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -348,10 +348,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-filedaemon_26.0.0-bullseye_amd64.deb
-Size: 282520
-SHA256: c61905342e91c0518c3df64ac3fb40905c82b840a49ddc95c183f30b5ba39518
-SHA1: d5fcb199c212e5bfe47c72a54a14d6209be87ad2
-MD5sum: 5a3c9ead46187799f19fba389c1ed23d
+Size: 282772
+SHA256: d568f4982df3e5ac43462d7b9c57415a61d8a3d8f911961676ea7ab1eb6d4e08
+SHA1: 895eb14da53b0d08854ee1d9b7965e2047f7725e
+MD5sum: 6fc344af9a874fb9c308b39abfda0b83
 Description: Backup Archiving Recovery Open Sourced - file daemon
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -374,10 +374,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-filedaemon-incus-python-plugin_26.0.0-bullseye_amd64.deb
-Size: 76624
-SHA256: f1b430d9e6cff8b6745b49051030b3e375d33583b42490be8f0a4182043d45a3
-SHA1: 53ca06c58c1a92a2fc86c7dc798d8f52f4a3fe7d
-MD5sum: fff4cd8e88cafa0dee7b3a52094a8bb6
+Size: 76636
+SHA256: 23b92b003b0b1f64a2d8e9695b8283f39b98931aa03769ad01711cb133aa947a
+SHA1: 713a3969c6dfe4f929a6cea24153fcdd0e55fe51
+MD5sum: a6f55d98524c396495468af07e677e12
 Description: Backup Archiving Recovery Open Sourced - file daemon Incus plugin
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -396,10 +396,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-filedaemon-ldap-python-plugin_26.0.0-bullseye_amd64.deb
-Size: 68668
-SHA256: 93a79c2da32bbe17e708023602981356f32eef031d3d5af2df97f6685ec06af3
-SHA1: fe47c37939aa4ce0c339405dcab4a5de6375498c
-MD5sum: 398c0c69f481692475a7b076c4b93d96
+Size: 68660
+SHA256: e4012a9ffce888a2c1f344b9658b300258a6efd5048d1e5a742ee3847392ad38
+SHA1: 060399d02fc1c6afa771c3fbda9e6b64ac0fe0eb
+MD5sum: 0bf84808bdd0f49668f6ab67e3dce5e4
 Description: Backup Archiving Recovery Open Sourced - file daemon LDAP plugin
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -418,10 +418,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-filedaemon-libcloud-python-plugin_26.0.0-bullseye_amd64.deb
-Size: 79172
-SHA256: 11ea4b7fab2f69def3e2c42a56c19c152321628d05e5e6dd49f38868d68486ea
-SHA1: 73a89b290b6eaff149dd6ed8810f258409e46350
-MD5sum: fcdb98b255fc80ebd6e2d03901a54723
+Size: 79176
+SHA256: 04e601b16d4cd6ab8e057698bf0b7874071ed5a13a987a071f384e0d04982ec4
+SHA1: 3753001a44deff1a81cf7d5c774b3e6f63c28191
+MD5sum: 65dc3ef69a96ca9a34b1affcef287109
 Description: Backup Archiving Recovery Open Sourced - file daemon Apache Libcloud plugin
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -440,10 +440,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-filedaemon-mariabackup-python-plugin_26.0.0-bullseye_amd64.deb
-Size: 69128
-SHA256: 8d785d1e4aebcb63dbdae99653b855685ca06f24d89e3534cf43be6564106f2e
-SHA1: 97a30290a5d79a54ed51462b4b9b5bc4c4ead5f1
-MD5sum: 971b9b77e7a23a042fa1e547986d34a5
+Size: 69080
+SHA256: b2c2d6f0869ad129290018cc5fbb02b081c125bd9436967be7de781659e5b380
+SHA1: ccd03da4abdccd2a433d6475b2fbb698d2340ee3
+MD5sum: 647e6537dd24a9a4288ec92e8405f907
 Description: Backup Archiving Recovery Open Sourced - file daemon Mariabackup plugin
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -462,10 +462,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-filedaemon-percona-xtrabackup-python-plugin_26.0.0-bullseye_amd64.deb
-Size: 69180
-SHA256: 43918c833cc743a4fa576065af6730193fc69f7493d279486680f57e81782823
-SHA1: be04806d64c620272dae4b4d7b0456e2e9379944
-MD5sum: a8c4c251d1d16afc2fbe361c82a87db5
+Size: 69184
+SHA256: efe14378e3b2b458b647703414020390009566787ec0a0147bbce7e376b675fe
+SHA1: 223cd87f1556796ea66199271c0f341d01031ad6
+MD5sum: 2a9a774dfa2ca126c7d23a87dfaee8f8
 Description: Backup Archiving Recovery Open Sourced - file daemon Percona XtraBackup plugin
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -484,10 +484,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-filedaemon-postgresql-python-plugin_26.0.0-bullseye_amd64.deb
-Size: 77836
-SHA256: 67a271e0d5b88d7a04e86e8c1f349c88ebeb6f568edd8b37f177c6a32a0baaa5
-SHA1: 987e036a300fa0120ca49dc838b37bd86487c6da
-MD5sum: 5b85188e25bb0763167929aab6aa7f29
+Size: 77844
+SHA256: c30fedba82aa11f3dbfc3854fda25b8525925562ecd0d6e1de4621c3d592d7f3
+SHA1: b1e8884e71eb396c132590f710cd3dcf2a67205f
+MD5sum: 4ebc0054b3723e0dc7f2a6e7f5d51bce
 Description: Backup Archiving Recovery Open Sourced - file daemon PostgreSQL plugin
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -506,10 +506,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-filedaemon-python-plugins-common_26.0.0-bullseye_amd64.deb
-Size: 72040
-SHA256: dc12a7730d82664e718e6625c633360cc0c3788e76835045c8181434b6b58044
-SHA1: c9137821ed2ae7b75b0fd21b37b666e4393fd490
-MD5sum: 4820ab322e55576eb8bd5fac604f925c
+Size: 72060
+SHA256: 1172aaec70e8093422f7beb37ce94304b524fcd6c01d86d560824e8dfd97e08c
+SHA1: 4078298b3a7e93cf441fc934a7ac5d939048ae42
+MD5sum: 4f15352912ad2072702971b77f897da1
 Description: Backup Archiving Recovery Open Sourced - file daemon Python plugin common files
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -558,10 +558,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-filedaemon-python3-plugin_26.0.0-bullseye_amd64.deb
-Size: 98172
-SHA256: 5c8929055b813c494a1989523056df6c72f1e7c6b70375a2520fb6531eb48811
-SHA1: 1a3a85bc855fc5cad8722099ec98c6bfba692e46
-MD5sum: 00b76f811d5d37751207030e8861bbcc
+Size: 98156
+SHA256: 9a9e7177dcd81dce71f0d66910236996db8c45776f7789ff10026dda608f0acb
+SHA1: 8c41e2e85b368fb65277bdd2091e05deeb41ee7e
+MD5sum: 8053243054ea2e926bd03caecf400155
 Description: Backup Archiving Recovery Open Sourced - file daemon Python plugin
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -584,10 +584,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-storage_26.0.0-bullseye_amd64.deb
-Size: 225552
-SHA256: 846296daff8fe444ca8c627f22d1c770ee71c98ef3316e754882dee6a6c1a8b6
-SHA1: e704525e694fada55dd0f68451475b95f3512d71
-MD5sum: 20988057340e66101d42e7982c4247e7
+Size: 225500
+SHA256: 707f2a7fe6fa8c7e1ba0665baccb9d021f2f64ffd526284346c39a287ca691fd
+SHA1: 04b65e31cc3cb9d1f3dd099e021999098a252d9a
+MD5sum: 1a6c58db592a6b0ee3b907f6f7f5ea76
 Description: Backup Archiving Recovery Open Sourced - storage daemon
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -611,10 +611,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-storage-dedupable_26.0.0-bullseye_amd64.deb
-Size: 115224
-SHA256: 9d876b4caf532eb2d0c2d477da9b2eee3450dff0b0437695bf2efec2a89076b8
-SHA1: 4c7a3506cdde2466ee876bddc32e9655c6989fa4
-MD5sum: 42a8e640d1ad25d8463782041767aade
+Size: 115172
+SHA256: ba6f3efa8000d7cd35bd9a51457ae461804832fb4483fda29d126a6995bdc0c6
+SHA1: cbbbd78f00305f666cfeae24d990786979caf9d3
+MD5sum: 122221ec3b1287356cc6aa27619923fa
 Description: Backup Archiving Recovery Open Sourced - storage daemon DEDUPABLE backend
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -635,10 +635,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-storage-dplcompat_26.0.0-bullseye_amd64.deb
-Size: 116880
-SHA256: 3fb2ac5e360ba5f1e2120e651648d1d10faacf920b6b17aa726aa4c8f53c263c
-SHA1: e55325ac2e08342824a529650e10011c6e30dadf
-MD5sum: 43bcee7fdcb85739262fa3f340621a2f
+Size: 116768
+SHA256: fb7918d46ea96b72cdf448441c9c518b47a0b45e1053abe043ae1769ffcdd29b
+SHA1: b046c2c210e2b10bfac64587548ba24509574905
+MD5sum: a716405c22028b468c41c3f11699e059
 Description: Backup Archiving Recovery Open Sourced - storage daemon droplet compatible backend
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -679,10 +679,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-storage-fifo_26.0.0-bullseye_amd64.deb
-Size: 73724
-SHA256: 8c24b435208a0b430aba4eac7d70b7be7fd7f9e43de2eda58479c93d1b162165
-SHA1: f1c0f32c0b3405d6d6b3240bffbbecc8c532d380
-MD5sum: feb4622bca7297c11e752318e41164d5
+Size: 73732
+SHA256: 747777f2479dd4dc13a3370e7805030726eff63eb17f3ae24dfdd622e10464a3
+SHA1: 464b672b93740b9e368a6bb0cfac415c536455de
+MD5sum: d68589d1c9635b8bc20e49879d2a2219
 Description: Backup Archiving Recovery Open Sourced - storage daemon FIFO backend
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -703,10 +703,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-storage-python-plugins-common_26.0.0-bullseye_amd64.deb
-Size: 65736
-SHA256: dc2e9293874c06b4ceef6b5609d54fd43a8f887ff199443b60ada557f1fca684
-SHA1: be8201ad1fc0cb08d49d104080058804f003890f
-MD5sum: b50c0172895189ddee241970e8ff2a64
+Size: 65720
+SHA256: f5899a446f9d92539e417179dff2146855afe8b47d19cd7ca2ac27ba316fc555
+SHA1: 01f93b97046b74a7a01a337be4978126f1d0f8d6
+MD5sum: 0139d00e9198f979a6ae32513cfb0f54
 Description: Backup Archiving Recovery Open Sourced - storage daemon Python plugin common files
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -753,10 +753,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: python
 Filename: pool/main/b/bareos/bareos-storage-python3-plugin_26.0.0-bullseye_amd64.deb
-Size: 88040
-SHA256: 81287334a7cdeba6ab9624f0b4514e0480f6a8f60806c8f3345991305561fff4
-SHA1: 16d779d76be63bb8f107b0d768000d336f26c11c
-MD5sum: 7294bd9662509467ef4d8c07c2d2a299
+Size: 88076
+SHA256: 149fdd8275c711e0a80d930adc2f7d391e130cfe4f43d37719b286ae2814d4e3
+SHA1: cb10c296c271327a2245dff03a4e3d0c41fd4601
+MD5sum: 3987b4cdba885ea3b194a5be66cdb706
 Description: Backup Archiving Recovery Open Sourced - storage daemon Python plugin
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -779,10 +779,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-storage-tape_26.0.0-bullseye_amd64.deb
-Size: 290748
-SHA256: 75b978d5488b008340211436c69866527136057beed57d6f59cf35da96c4e445
-SHA1: 732c4cd31bbb638053029c9576de58b235216878
-MD5sum: ce4ca31fd7841182c2c2134e089d191f
+Size: 290460
+SHA256: 5a5b88b6094d7fb333f7173b43faaa52808b6707524e34ac9a85d16b7d6e7640
+SHA1: bbd56692cdad1e5e0a53e4291796274b95c1bff8
+MD5sum: 870e84feb21d763edd9b56e70a9869e5
 Description: Backup Archiving Recovery Open Sourced - storage daemon tape support
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -809,10 +809,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-tools_26.0.0-bullseye_amd64.deb
-Size: 597652
-SHA256: d54e6b714bc6f83f42108e0c3dfe105869b087dffca8421417fac12cd195af49
-SHA1: 9423972e8d73032f63aef3abcd8c50a214bf121f
-MD5sum: f27180d576d086f5329808cd10153a5a
+Size: 597720
+SHA256: e5fbd14b1b41318d9a372f9ad8a5637bb452c2c11265cc3e3526a8e8d3e3aae6
+SHA1: 5503d4a98ffe25791021d6bd5ee6daec3894f05f
+MD5sum: af0096b2056bf2233fa07fd91639ce71
 Description: Backup Archiving Recovery Open Sourced - common tools
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -834,10 +834,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-traymonitor_26.0.0-bullseye_amd64.deb
-Size: 232812
-SHA256: 88e842525b235b3ee89fe211a9afb103baab91108217296688e24dbfb98502e1
-SHA1: 96fa1718a04fdfe8b265ad52a1bd75bc9e5ceb4e
-MD5sum: 72a3c8aae5cd2dc2e4d587fa7af0ee86
+Size: 232932
+SHA256: d293e70477b31a367dd4197296c30cc6ab75720332b50e653bc9392d86a533ba
+SHA1: a40247baa3b570e155a54c1e96a5f71dbd8f8f2b
+MD5sum: 81e259dce2fb1471c52c4673745bb43a
 Description: Backup Archiving Recovery Open Sourced - tray monitor
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -859,10 +859,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: metapackages
 Filename: pool/main/b/bareos/bareos-webui_26.0.0-bullseye_all.deb
-Size: 64320
-SHA256: f13f109cac944788a3368dc7954668255984826d1945604399a4753ea601364a
-SHA1: f87a5ccbce0c08f7063a2b8b262250aa8b499018
-MD5sum: 7fd872fcb406359ea6d20d8b2719849f
+Size: 64328
+SHA256: e1031475a747fd81e5dcc733d1d4d17acbd2735f273c65a2e4e080c4d08f4f87
+SHA1: 435fafacae6295ba479be5dea3cbb37afd41cfdd
+MD5sum: 6318641f8cb3c61ee2f40cd9901f2143
 Description: Metapackage for the Vue-based Bareos WebUI
  This package installs the Vue-based Bareos WebUI.
 
@@ -878,9 +878,9 @@ Priority: optional
 Section: oldlibs
 Filename: pool/main/b/bareos/bareos-webui-new_26.0.0-bullseye_all.deb
 Size: 63652
-SHA256: c3555dd484ad1128349012909a29abdd35763597f2305ac21fed33922e5f94e9
-SHA1: c2b293c49ef8c98780ad188b599a91d8427b2ece
-MD5sum: 6fde9dc9e69d723e07eba6fd7e1ba75f
+SHA256: 417f5e59b4050734a33e9f12d9723bb15714e3e8e1dd37560fd0ad855867c08d
+SHA1: 00170edcf542ea94cb742691df2528f1aa6b5835
+MD5sum: cc200eb20e74d9136e5ac5d1135186fa
 Description: Transitional package for the Vue-based Bareos WebUI
  This package upgrades the Bareos 25.1 technical preview to bareos-webui-vue.
  It can be removed after the upgrade.
@@ -898,10 +898,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-webui-php_26.0.0-bullseye_all.deb
-Size: 3000748
-SHA256: 31482e2f917095dd4234a61a83bef05461c3b58818b20b6ff27c3baed2628878
-SHA1: 5048b6ca0cf5068140bd07167af691fb65f0a75e
-MD5sum: 89bedec4ae99b59ee9999fbddda88a65
+Size: 3000340
+SHA256: b74c6f8a0ea007d83c38a5c18916dacc3c03a65ebac00691800675d42a49cead
+SHA1: a6421e7ec970f67cd8c1bcf182cf1e475f0077e1
+MD5sum: 5034c4fcfd3f1b3d33f126dfb4e0d8c2
 Description: Backup Archiving Recovery Open Sourced - PHP webui
  This package contains the Bareos WebUI.
 
@@ -916,10 +916,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-webui-proxy_26.0.0-bullseye_amd64.deb
-Size: 259336
-SHA256: 17eca05d60a28b088792f6838179f94c8fce1354de221d698e5d55b1ae95af01
-SHA1: 40f536acf04f08ae6e5b5e31372d137e74354003
-MD5sum: 2589cdd8f2929bdc7484c06c3b1606bb
+Size: 259312
+SHA256: 87d7051c2ac707fc76dc2a5288436d88cca387bf506bbe2738362ae4bd90a2d9
+SHA1: 892ff2a978e387bc0ea47bb17bb453224cad9b8f
+MD5sum: c91ea7769583b6a73d9ccf2e9ca6cda1
 Description: Backup Archiving Recovery Open Sourced - WebUI WebSocket proxy
  Bareos is a set of programs to manage backup, recovery and verification of
  data across a network of computers of different kinds.
@@ -942,10 +942,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-webui-vue_26.0.0-bullseye_all.deb
-Size: 1719484
-SHA256: 0fe26e1f4cf7b5be109d436b465a4ab9623168b806657b85c96e5e5f0ac5de91
-SHA1: f707aba564450cb6620b1994ceef7e094eefd692
-MD5sum: 8ceb0828aeff2eb63021a253df93aa98
+Size: 1719444
+SHA256: a78d8ca72700a64b3a87c8892998a6594a5f1f479323a25c0949d35b331f4775
+SHA1: f649bea0857ee768b6814d1c643871edd16bc68e
+MD5sum: 0fe47a50ee37259764e1363443e13f66
 Description: Backup Archiving Recovery Open Sourced - Vue webui
  This package contains the Vue-based Bareos WebUI.
 

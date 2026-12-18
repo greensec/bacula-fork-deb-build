@@ -9,10 +9,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: metapackages
 Filename: pool/main/b/bareos/bareos-webui_26.0.0-bullseye_all.deb
-Size: 64320
-SHA256: f13f109cac944788a3368dc7954668255984826d1945604399a4753ea601364a
-SHA1: f87a5ccbce0c08f7063a2b8b262250aa8b499018
-MD5sum: 7fd872fcb406359ea6d20d8b2719849f
+Size: 64328
+SHA256: e1031475a747fd81e5dcc733d1d4d17acbd2735f273c65a2e4e080c4d08f4f87
+SHA1: 435fafacae6295ba479be5dea3cbb37afd41cfdd
+MD5sum: 6318641f8cb3c61ee2f40cd9901f2143
 Description: Metapackage for the Vue-based Bareos WebUI
  This package installs the Vue-based Bareos WebUI.
 
@@ -28,9 +28,9 @@ Priority: optional
 Section: oldlibs
 Filename: pool/main/b/bareos/bareos-webui-new_26.0.0-bullseye_all.deb
 Size: 63652
-SHA256: c3555dd484ad1128349012909a29abdd35763597f2305ac21fed33922e5f94e9
-SHA1: c2b293c49ef8c98780ad188b599a91d8427b2ece
-MD5sum: 6fde9dc9e69d723e07eba6fd7e1ba75f
+SHA256: 417f5e59b4050734a33e9f12d9723bb15714e3e8e1dd37560fd0ad855867c08d
+SHA1: 00170edcf542ea94cb742691df2528f1aa6b5835
+MD5sum: cc200eb20e74d9136e5ac5d1135186fa
 Description: Transitional package for the Vue-based Bareos WebUI
  This package upgrades the Bareos 25.1 technical preview to bareos-webui-vue.
  It can be removed after the upgrade.
@@ -48,10 +48,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-webui-php_26.0.0-bullseye_all.deb
-Size: 3000748
-SHA256: 31482e2f917095dd4234a61a83bef05461c3b58818b20b6ff27c3baed2628878
-SHA1: 5048b6ca0cf5068140bd07167af691fb65f0a75e
-MD5sum: 89bedec4ae99b59ee9999fbddda88a65
+Size: 3000340
+SHA256: b74c6f8a0ea007d83c38a5c18916dacc3c03a65ebac00691800675d42a49cead
+SHA1: a6421e7ec970f67cd8c1bcf182cf1e475f0077e1
+MD5sum: 5034c4fcfd3f1b3d33f126dfb4e0d8c2
 Description: Backup Archiving Recovery Open Sourced - PHP webui
  This package contains the Bareos WebUI.
 
@@ -69,10 +69,10 @@ Homepage: http://www.bareos.org/
 Priority: optional
 Section: admin
 Filename: pool/main/b/bareos/bareos-webui-vue_26.0.0-bullseye_all.deb
-Size: 1719484
-SHA256: 0fe26e1f4cf7b5be109d436b465a4ab9623168b806657b85c96e5e5f0ac5de91
-SHA1: f707aba564450cb6620b1994ceef7e094eefd692
-MD5sum: 8ceb0828aeff2eb63021a253df93aa98
+Size: 1719444
+SHA256: a78d8ca72700a64b3a87c8892998a6594a5f1f479323a25c0949d35b331f4775
+SHA1: f649bea0857ee768b6814d1c643871edd16bc68e
+MD5sum: 0fe47a50ee37259764e1363443e13f66
 Description: Backup Archiving Recovery Open Sourced - Vue webui
  This package contains the Vue-based Bareos WebUI.
 

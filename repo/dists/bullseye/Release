@@ -1,26 +1,26 @@
 Codename: bullseye
-Date: Fri, 18 Dec 2026 23:00:42 UTC
+Date: Fri, 18 Dec 2026 23:23:46 UTC
 Architectures: amd64 arm64
 Components: main
 Description: greensec/bacula-fork-deb-build
 MD5Sum:
- 22dd2e872a489212060be56213bfb2f4 41505 main/binary-amd64/Packages
- 880d3e14b51e9a2f9ddf7a563c0fa7a9 7927 main/binary-amd64/Packages.gz
+ dc5812433d30a9ac5496bfed04a0aff5 41505 main/binary-amd64/Packages
+ cb3ce23df9fac1f0c6a3a754686cca5d 7939 main/binary-amd64/Packages.gz
  c8a7ecec259dd151e51787e177ff1422 80 main/binary-amd64/Release
- b032f0fec323e0db90a504e18ad6ce63 2919 main/binary-arm64/Packages
- 6bbccc75c36f4d972edadb45c47b5220 1029 main/binary-arm64/Packages.gz
+ ede71ed37919293706973972fcfcd698 2919 main/binary-arm64/Packages
+ 9ebe35adf23569a2b74d241e8b499c79 1029 main/binary-arm64/Packages.gz
  dd785320eacc9760d45287a982aedaa2 80 main/binary-arm64/Release
 SHA1:
- 71f019765d333ccc993859822bdfae0697d2213e 41505 main/binary-amd64/Packages
- 267b847af71189cb9bc7a830b0b4264f16a92984 7927 main/binary-amd64/Packages.gz
+ e82ad82d67cb1003ab8323d8d0f9294dc3d1375f 41505 main/binary-amd64/Packages
+ 26a0d4ffe2c1a26f208d560922c941a9a822a08d 7939 main/binary-amd64/Packages.gz
  6ecbe32ac4e26453096e4d1b31561813d8ef7052 80 main/binary-amd64/Release
- b92a6643cfdda537a32a8b06f3b4cad78770af71 2919 main/binary-arm64/Packages
- 813008de3576c4368f16c7b0763fc3273b28cad9 1029 main/binary-arm64/Packages.gz
+ 255b369b8280d15f87f098529162a0cbeff02238 2919 main/binary-arm64/Packages
+ 672c1bbecfef12f0eeee40afec36eb30c4fc3d1b 1029 main/binary-arm64/Packages.gz
  bb968a24519d5a7a32c087ca673d30558f83ec97 80 main/binary-arm64/Release
 SHA256:
- de7b9e9ad9339152d9b6e0d322d2d522981d4a5a124dc26e066641e873d2aa3c 41505 main/binary-amd64/Packages
- 7a78ebfe3459e4a57dc5b3ef87ede65601a6163aac212eebfdf588dd7aa4963e 7927 main/binary-amd64/Packages.gz
+ ed2fb91023e10a79c47b683bbe634fab230ef5dafd480824aff1e74120b0204b 41505 main/binary-amd64/Packages
+ f4a6c9ea8ccb8e1091bb10aaf19ac50fb046311ea0682fc5fa72d9bd97fa89a5 7939 main/binary-amd64/Packages.gz
  084ef64666deb6f4717d923bb0fb38510ac8b1d20eb1446fe10b003809be8b75 80 main/binary-amd64/Release
- e1bbeee56bb01ea09f1a8f07d644daf6d418ce20a8cd9a2dec273987390a0a40 2919 main/binary-arm64/Packages
- f0743a9293be262e16efda47c40a3eb0917edabde741f2cb7c3a57fc63fb10c3 1029 main/binary-arm64/Packages.gz
+ 2fc1b59754adfc474ca7f1f0aae15e7a5357b1c81b7b90fd101486cd747a53fd 2919 main/binary-arm64/Packages
+ 032a1ac4009c3c22fda2afc4ce352009d2fd66c61418102eed9085f2ad29471c 1029 main/binary-arm64/Packages.gz
  2fcfdccdf0714452b84f43ce57726101771352df8b734d7cd868dce8b5a3a091 80 main/binary-arm64/Release
