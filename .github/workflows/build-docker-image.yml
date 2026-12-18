@@ -10,6 +10,8 @@ on:
         options:
           - 'trixie'
           - 'bookworm'
+          - 'bullseye'
+          - 'buster'
         required: true
       arch:
         type: choice

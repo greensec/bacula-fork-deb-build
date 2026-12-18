@@ -22,8 +22,15 @@ RUN set -e \
     && echo "deb http://deb.debian.org/debian trixie-backports main" >/etc/apt/sources.list.d/trixie-backports.list \
     && wget -O- http://download.bareos.org/current/Debian_13/add_bareos_repositories.sh | bash \
     && apt-get update \
-    && DEBIAN_FRONTEND=noninteractive apt-get install -y git git-buildpackage cmake \
+    && DEBIAN_FRONTEND=noninteractive apt-get install -y git git-buildpackage cmake postgresql libtirpc-dev \
     && DEBIAN_FRONTEND=noninteractive apt-get build-dep -y --host-architecture arm64 bareos \
     && DEBIAN_FRONTEND=noninteractive apt-get build-dep -y --host-architecture arm64 python-bareos \
     && rm -rf /var/lib/apt/lists/* \
     && rm -rf /tmp/* /var/tmp/* /var/log/*
+
+# bareos-webui-vue requires node >= 22.12 at build time
+RUN	set -e \
+    && wget -qO node.tar.gz https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-x64.tar.gz \
+    && echo "1866b4e5a0116e006cdffd40c32980429760613406df18fa5e8900efd0a662cd  node.tar.gz" | sha256sum -c - \
+    && tar -xzf node.tar.gz -C /usr/local --strip-components=1 \
+    && rm -f node.tar.gz

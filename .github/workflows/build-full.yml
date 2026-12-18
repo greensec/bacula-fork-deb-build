@@ -7,6 +7,10 @@ on:
         description: 'Version Tag'
         default: '26.0.0'
         required: true
+      version_tag_buster:
+        description: 'Version Tag for Debian 10 buster (max 23.x - needs C++20 toolchain newer than buster provides)'
+        default: '23.1.10'
+        required: true
   create:
     tags:
       - '*'
@@ -18,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os-version: ["bookworm", "trixie"]
+        os-version: ["bullseye", "bookworm", "trixie"]
         arch: ["amd64", "arm64"]
     container:
       image: "ghcr.io/${{ github.repository_owner }}/bacula-fork-custom-build:${{ matrix.os-version }}-${{ matrix.arch }}"
@@ -51,10 +55,48 @@ jobs:
           name: "packages-${{ matrix.os-version }}-${{ matrix.arch }}"
           path: ./*.deb
 
+  build-buster:
+    name: Build packages
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os-version: ["buster"]
+        arch: ["amd64"]
+    container:
+      image: "ghcr.io/${{ github.repository_owner }}/bacula-fork-custom-build:${{ matrix.os-version }}-${{ matrix.arch }}"
+      options: --privileged --device /dev/fuse
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+      - name: Set env
+        # buster cannot build 26.x (no C++20 toolchain) - always use the
+        # pinned buster version, never the pushed tag
+        run: echo "VERSION_TAG=${{ github.event.inputs.version_tag_buster || '23.1.10' }}" >> $GITHUB_ENV
+      - name: Cache build
+        uses: actions/cache@v6
+        with:
+          path: |
+            cache
+          key: "${{ matrix.os-version }}-build-cache-${{ matrix.arch }}"
+          restore-keys: |
+            "${{ matrix.os-version }}-build-cache-${{ matrix.arch }}"
+      - name: Run build script
+        run: ./scripts/build.sh
+        env:
+          DEB_FLAVOR: "${{ matrix.os-version }}"
+          DEB_HOST_ARCH: "${{ matrix.arch }}"
+      - name: Upload deb files
+        uses: actions/upload-artifact@v7
+        with:
+          name: "packages-${{ matrix.os-version }}-${{ matrix.arch }}"
+          path: ./*.deb
+
   merge-artefacts:
     runs-on: ubuntu-latest
     needs:
       - build
+      - build-buster
     steps:
       - name: debian-packages
         uses: actions/upload-artifact/merge@v7
@@ -79,11 +121,44 @@ jobs:
     runs-on: ubuntu-latest
     needs:
       - build
+      - build-buster
     strategy:
       max-parallel: 1
       matrix:
-        os-version: ["bookworm", "trixie"]
+        os-version: ["bullseye", "bookworm", "trixie"]
         arch: ["amd64", "arm64"]
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: "packages-${{ matrix.os-version }}-${{ matrix.arch }}"
+      - name: Display structure of downloaded files
+        run: ls -R
+      - name: Add ${{ matrix.os-version }} release
+        uses: smeinecke/apt-repo-action@v2.3.0
+        with:
+          github_token: ${{ github.token }}
+          repo_supported_arch: |
+            amd64
+            arm64
+          repo_supported_version: |
+            buster
+            bullseye
+            bookworm
+            trixie
+          file: |
+            *-${{ matrix.os-version }}*.deb
+          file_target_version: ${{ matrix.os-version }}
+          private_key: ${{ secrets.APT_SIGNING_KEY }}
+          key_passphrase: ""
+
+  add_repo_buster:
+    runs-on: ubuntu-latest
+    needs: "add_repo"
+    strategy:
+      max-parallel: 1
+      matrix:
+        os-version: ["buster"]
+        arch: ["amd64"]
     steps:
       - uses: actions/download-artifact@v8
         with:

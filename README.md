@@ -2,11 +2,17 @@
 Debian build of the `unnamed` bacula (as its name is a registered trademark) fork.
 
 ## Currently supported debian versions:
+ * buster
+ * bullseye
  * bookworm
  * trixie
 
-Older releases (stretch, buster, bullseye) remain available in the repository
-but are no longer built.
+Older releases (stretch) remain available in the repository but are no longer
+built.
+
+Note: buster builds are capped at bareos 23.x (default `23.1.10`, override via
+the `version_tag_buster` workflow input). Bareos 26.x requires a C++20 toolchain
+that buster does not provide. Buster is built for amd64 only.
 
 ## How to add this repository:
 

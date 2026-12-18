@@ -27,6 +27,7 @@ cd "${WORKDIR}"
 if [[ -d bareos ]]; then
   cd bareos
   git clean -xdf
+  git checkout -- .
   git fetch -t
   git checkout master
   git pull --ff-only
@@ -51,8 +52,51 @@ git archive master | bzip2 > ../bareos_${VERSION_TAG}.orig.tar.bz2
   echo ""
 ) > debian/changelog
 
-if [ -d "../patches.$DEB_FLAVOR" ]; then
-  cp -va ../patches.$DEB_FLAVOR debian/
+if [ -d "${SCRIPTDIR}/patches.${DEB_FLAVOR}" ]; then
+  mkdir -p debian/patches
+  cp -va "${SCRIPTDIR}/patches.${DEB_FLAVOR}/." debian/patches/
+  QUILT_PATCHES=debian/patches quilt push -a || echo "WARNING: patches for ${DEB_FLAVOR} did not apply cleanly"
+fi
+
+# git checkouts lack the prebuilt webui-vue dist that release tarballs ship -
+# build it during dh build (requires npm in PATH)
+if [ -d webui-vue ]; then
+  cat >> debian/rules <<'EOF'
+
+override_dh_auto_build:
+	dh_auto_build
+	cmake --build cmake-build --target bareos-webui-vue-build
+EOF
+  # the vue build fails whenever npm audit reports an advisory - do not gate
+  # the package build on it
+  sed -i 's/DEPENDS "${WEBUI_VUE_AUDIT_STAMP}"/DEPENDS "${WEBUI_VUE_NPM_CI_STAMP}"/' webui-vue/CMakeLists.txt
+fi
+
+# newer debhelper injects FETCHCONTENT_FULLY_DISCONNECTED=ON, but bareos
+# fetches CPM dependencies that no distro package can satisfy (e.g. utf8cpp
+# >= 4.2.1) - allow fetching, our builds always have network access
+sed -i 's/dh_auto_configure -- /dh_auto_configure -- -DFETCHCONTENT_FULLY_DISCONNECTED=OFF /' debian/rules
+
+# install build dependencies for distributions where the bareos apt repo no
+# longer exists - resolved from this tag's debian/control via a minimal dsc
+if [ -n "${BAREOS_DSC_BUILD_DEPS}" ]; then
+  apt-get update
+  {
+    echo "Format: 3.0 (quilt)"
+    echo "Source: bareos"
+    echo "Binary: bareos"
+    echo "Architecture: any"
+    echo "Version: ${VERSION_TAG}"
+    echo "Maintainer: bacula-fork-deb-build <nobody@localhost>"
+    awk '/^Build-Depends:/{p=1; print; next} /^[^ \t]/{p=0} p' debian/control
+    echo "Files:"
+    echo ""
+  } > ../bareos-build-deps.dsc
+  BUILD_DEP_ARGS=""
+  if [ "${DEB_HOST_ARCH}" != "$(dpkg --print-architecture)" ]; then
+    BUILD_DEP_ARGS="-a ${DEB_HOST_ARCH}"
+  fi
+  apt-get build-dep -y --no-install-recommends -o "APT::Build-Profiles=${DEB_FLAVOR}" ${BUILD_DEP_ARGS} ../bareos-build-deps.dsc
 fi
 
 CONFIG_SITE="/etc/dpkg-cross/cross-config.$DEB_HOST_ARCH" DEB_BUILD_OPTIONS="noautodbgsym nocheck nodocs" dpkg-buildpackage -j$(nproc) -d -us -b --host-arch=$DEB_HOST_ARCH

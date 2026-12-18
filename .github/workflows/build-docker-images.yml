@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os-version: ["bookworm", "trixie"]
+        os-version: ["buster", "bullseye", "bookworm", "trixie"]
         arch: ["amd64", "arm64"]
     steps:
       - name: Set up QEMU
