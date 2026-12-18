@@ -1,5 +1,5 @@
 Codename: bullseye
-Date: Fri, 18 Dec 2026 23:23:46 UTC
+Date: Fri, 18 Dec 2026 23:24:29 UTC
 Architectures: amd64 arm64
 Components: main
 Description: greensec/bacula-fork-deb-build
@@ -7,20 +7,20 @@ MD5Sum:
  dc5812433d30a9ac5496bfed04a0aff5 41505 main/binary-amd64/Packages
  cb3ce23df9fac1f0c6a3a754686cca5d 7939 main/binary-amd64/Packages.gz
  c8a7ecec259dd151e51787e177ff1422 80 main/binary-amd64/Release
- ede71ed37919293706973972fcfcd698 2919 main/binary-arm64/Packages
- 9ebe35adf23569a2b74d241e8b499c79 1029 main/binary-arm64/Packages.gz
+ ad7ce6d8b171484a56459a254449a489 37015 main/binary-arm64/Packages
+ e42396f25a30d472a61f67e7a5a8ef5f 7327 main/binary-arm64/Packages.gz
  dd785320eacc9760d45287a982aedaa2 80 main/binary-arm64/Release
 SHA1:
  e82ad82d67cb1003ab8323d8d0f9294dc3d1375f 41505 main/binary-amd64/Packages
  26a0d4ffe2c1a26f208d560922c941a9a822a08d 7939 main/binary-amd64/Packages.gz
  6ecbe32ac4e26453096e4d1b31561813d8ef7052 80 main/binary-amd64/Release
- 255b369b8280d15f87f098529162a0cbeff02238 2919 main/binary-arm64/Packages
- 672c1bbecfef12f0eeee40afec36eb30c4fc3d1b 1029 main/binary-arm64/Packages.gz
+ e3152f3c782192dbbbb63916b8914b181f1e80fc 37015 main/binary-arm64/Packages
+ 870b8dc6010c766064456d35be23f8ebfc1ae460 7327 main/binary-arm64/Packages.gz
  bb968a24519d5a7a32c087ca673d30558f83ec97 80 main/binary-arm64/Release
 SHA256:
  ed2fb91023e10a79c47b683bbe634fab230ef5dafd480824aff1e74120b0204b 41505 main/binary-amd64/Packages
  f4a6c9ea8ccb8e1091bb10aaf19ac50fb046311ea0682fc5fa72d9bd97fa89a5 7939 main/binary-amd64/Packages.gz
  084ef64666deb6f4717d923bb0fb38510ac8b1d20eb1446fe10b003809be8b75 80 main/binary-amd64/Release
- 2fc1b59754adfc474ca7f1f0aae15e7a5357b1c81b7b90fd101486cd747a53fd 2919 main/binary-arm64/Packages
- 032a1ac4009c3c22fda2afc4ce352009d2fd66c61418102eed9085f2ad29471c 1029 main/binary-arm64/Packages.gz
+ b8b8b5c46474056422ad3453c5b15222445b46803aeb3aa8732731b09e62f7df 37015 main/binary-arm64/Packages
+ ec362a3345d5ab912e62ad1570c92b9bdf46ea7e69a93f44102c03ac1893d6cd 7327 main/binary-arm64/Packages.gz
  2fcfdccdf0714452b84f43ce57726101771352df8b734d7cd868dce8b5a3a091 80 main/binary-arm64/Release
