@@ -126,3 +126,9 @@ fi
 CONFIG_SITE="/etc/dpkg-cross/cross-config.$DEB_HOST_ARCH" DEB_BUILD_OPTIONS="noautodbgsym nocheck nodocs" dpkg-buildpackage -j$(nproc) -d -us -b --host-arch=$DEB_HOST_ARCH
 cd ..
 rm -vf *-dbg*.deb
+# _all packages are arch-independent; parallel arch builds produce same-version
+# debs with different content that reprepro refuses to include twice - only
+# ship them from the amd64 leg (always present in the build matrix)
+if [ "${DEB_HOST_ARCH}" != "amd64" ]; then
+  rm -vf *_all.deb
+fi
