@@ -58,15 +58,23 @@ if [ -d "${SCRIPTDIR}/patches.${DEB_FLAVOR}" ]; then
   QUILT_PATCHES=debian/patches quilt push -a || echo "WARNING: patches for ${DEB_FLAVOR} did not apply cleanly"
 fi
 
-# git checkouts lack the prebuilt webui-vue dist that release tarballs ship -
-# build it during dh build (requires npm in PATH)
-if [ -d webui-vue ]; then
-  cat >> debian/rules <<'EOF'
+{
+  echo ""
+  echo "override_dh_auto_build:"
+  # CPM-fetched xxHash enables x86 dispatch mode based on the HOST cpu, which
+  # breaks cross builds - disable dispatch when not building for amd64
+  if [ "${DEB_HOST_ARCH}" != "amd64" ] && [ "${DEB_HOST_ARCH}" != "x86_64" ]; then
+    printf '\tsed -i "s/DEFINED DISPATCH/DEFINED DISPATCH_OFF/" cmake-build/_deps/xxhash-src/cmake_unofficial/CMakeLists.txt 2>/dev/null || true\n'
+  fi
+  printf '\tdh_auto_build\n'
+  # git checkouts lack the prebuilt webui-vue dist that release tarballs
+  # ship - build it during dh build (requires npm in PATH)
+  if [ -d webui-vue ]; then
+    printf '\tcmake --build cmake-build --target bareos-webui-vue-build\n'
+  fi
+} >> debian/rules
 
-override_dh_auto_build:
-	dh_auto_build
-	cmake --build cmake-build --target bareos-webui-vue-build
-EOF
+if [ -d webui-vue ]; then
   # the vue build fails whenever npm audit reports an advisory - do not gate
   # the package build on it
   sed -i 's/DEPENDS "${WEBUI_VUE_AUDIT_STAMP}"/DEPENDS "${WEBUI_VUE_NPM_CI_STAMP}"/' webui-vue/CMakeLists.txt
