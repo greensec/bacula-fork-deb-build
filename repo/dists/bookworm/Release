@@ -1,26 +1,26 @@
 Codename: bookworm
-Date: Fri, 18 Dec 2026 23:24:29 UTC
+Date: Fri, 18 Dec 2026 23:25:22 UTC
 Architectures: amd64 arm64
 Components: main
 Description: greensec/bacula-fork-deb-build
 MD5Sum:
- d7045ec71581daf938faea48cf7c7945 19583 main/binary-amd64/Packages
- 46e1b3587bac10b880583c2ebec5b28e 4491 main/binary-amd64/Packages.gz
+ 63921c26f803ce29976c0f5061d4b088 40963 main/binary-amd64/Packages
+ a735768b8ebe2e63cfc5747e1c0dca54 7977 main/binary-amd64/Packages.gz
  c8a7ecec259dd151e51787e177ff1422 80 main/binary-amd64/Release
- d41d8cd98f00b204e9800998ecf8427e 0 main/binary-arm64/Packages
- 7029066c27ac6f5ef18d660d5741979a 20 main/binary-arm64/Packages.gz
+ 1473ee19eff62245e0421d8e48830822 2919 main/binary-arm64/Packages
+ e5a807bc7ac53bdd6812479cd0e03046 1030 main/binary-arm64/Packages.gz
  dd785320eacc9760d45287a982aedaa2 80 main/binary-arm64/Release
 SHA1:
- aa6f19708ee47e2613b9cbea7e1c80fc325d1b19 19583 main/binary-amd64/Packages
- 7f32db45351916fbd9e6c3e97507c4023c833945 4491 main/binary-amd64/Packages.gz
+ 02b22f531aebdbdceb4c1653fee0db1b7c515793 40963 main/binary-amd64/Packages
+ 0a329000b5bf09aa80a4dadeb1f72d7c7219db01 7977 main/binary-amd64/Packages.gz
  6ecbe32ac4e26453096e4d1b31561813d8ef7052 80 main/binary-amd64/Release
- da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-arm64/Packages
- 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-arm64/Packages.gz
+ 186cdf83995260d98ffb9a87b39709d9df72b2af 2919 main/binary-arm64/Packages
+ a9453bf2737c059d2e0db90ecdc7611f8aa62896 1030 main/binary-arm64/Packages.gz
  bb968a24519d5a7a32c087ca673d30558f83ec97 80 main/binary-arm64/Release
 SHA256:
- 1c6d76f84c32ff387cbd30b357856c89c612bf9c9758d1ed6015079653a9809c 19583 main/binary-amd64/Packages
- 887856beeaa8e454d6152dbb0bba1c120ba78ce464467b7f858ccb3ab3371baf 4491 main/binary-amd64/Packages.gz
+ b3e4971d9f14056735ae1577720c3aa793ec08c39b069a263a0aab502c183345 40963 main/binary-amd64/Packages
+ 46368aee3eec343c16eaa4d4410c0bcea77f32d0ee34a082ca057aac446e0c29 7977 main/binary-amd64/Packages.gz
  084ef64666deb6f4717d923bb0fb38510ac8b1d20eb1446fe10b003809be8b75 80 main/binary-amd64/Release
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-arm64/Packages
- 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-arm64/Packages.gz
+ 45a8d0cb939c5c5143857ea7effd2fe80fc08aa9dce5bff074e1192d2415cbb7 2919 main/binary-arm64/Packages
+ 64241eb64076fed1c72297e5b1bd27f565387f4e73d6fc1e8e1f0e3e834bea76 1030 main/binary-arm64/Packages.gz
  2fcfdccdf0714452b84f43ce57726101771352df8b734d7cd868dce8b5a3a091 80 main/binary-arm64/Release
