@@ -22,7 +22,7 @@ RUN set -e \
     && echo "deb http://http.debian.net/debian bookworm-backports main" >/etc/apt/sources.list.d/bookworm-backports.list \
     && wget -O- http://download.bareos.org/current/Debian_12/add_bareos_repositories.sh | bash \
     && apt-get update \
-    && DEBIAN_FRONTEND=noninteractive apt-get install -y git git-buildpackage cmake postgresql libtirpc-dev \
+    && DEBIAN_FRONTEND=noninteractive apt-get install -y git git-buildpackage cmake postgresql libtirpc-dev:arm64 \
     && DEBIAN_FRONTEND=noninteractive apt-get build-dep -y --host-architecture arm64 bareos \
     && DEBIAN_FRONTEND=noninteractive apt-get build-dep -y --host-architecture arm64 python-bareos \
     && rm -rf /var/lib/apt/lists/* \

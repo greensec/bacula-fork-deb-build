@@ -22,7 +22,7 @@ RUN set -e \
     && echo "deb http://deb.debian.org/debian trixie-backports main" >/etc/apt/sources.list.d/trixie-backports.list \
     && wget -O- http://download.bareos.org/current/Debian_13/add_bareos_repositories.sh | bash \
     && apt-get update \
-    && DEBIAN_FRONTEND=noninteractive apt-get install -y git git-buildpackage cmake postgresql libtirpc-dev \
+    && DEBIAN_FRONTEND=noninteractive apt-get install -y git git-buildpackage cmake postgresql libtirpc-dev:arm64 \
     && DEBIAN_FRONTEND=noninteractive apt-get build-dep -y --host-architecture arm64 bareos \
     && DEBIAN_FRONTEND=noninteractive apt-get build-dep -y --host-architecture arm64 python-bareos \
     && rm -rf /var/lib/apt/lists/* \
