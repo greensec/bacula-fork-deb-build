@@ -88,11 +88,17 @@ sed -i 's/dh_auto_configure -- /dh_auto_configure -- -DFETCHCONTENT_FULLY_DISCON
 # cross builds need to execute target-arch binaries (:arm64 package postinst
 # scripts, cmake probing the target python interpreter) - enable the qemu
 # binfmt handler; the container runs --privileged so binfmt_misc is writable
-if [ "${DEB_HOST_ARCH}" != "$(dpkg --print-architecture)" ] && command -v update-binfmts >/dev/null; then
+if [ "${DEB_HOST_ARCH}" != "$(dpkg --print-architecture)" ]; then
   QEMU_ARCH="${DEB_HOST_ARCH}"
   [ "${QEMU_ARCH}" = "arm64" ] && QEMU_ARCH="aarch64"
   mount -t binfmt_misc binfmt_misc /proc/sys/fs/binfmt_misc 2>/dev/null || true
-  update-binfmts --enable "qemu-${QEMU_ARCH}" 2>/dev/null || true
+  if [ -f "/usr/lib/binfmt.d/qemu-${QEMU_ARCH}.conf" ]; then
+    # bookworm and newer register via binfmt.d specs (normally applied by
+    # systemd-binfmt.service, which does not run in containers)
+    grep -h '^:' "/usr/lib/binfmt.d/qemu-${QEMU_ARCH}.conf" > /proc/sys/fs/binfmt_misc/register || true
+  elif command -v update-binfmts >/dev/null; then
+    update-binfmts --enable "qemu-${QEMU_ARCH}" || true
+  fi
 fi
 
 # install build dependencies for distributions where the bareos apt repo no
