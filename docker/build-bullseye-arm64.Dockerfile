@@ -12,7 +12,7 @@ RUN	set -e \
     && printf "deb http://archive.debian.org/debian bullseye main contrib non-free\ndeb http://archive.debian.org/debian bullseye-backports main contrib non-free\ndeb http://archive.debian.org/debian-security bullseye-security main contrib non-free\n" > /etc/apt/sources.list \
     && dpkg --add-architecture arm64 \
     && apt-get update \
-    && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends wget ca-certificates gnupg quilt distcc dpkg-cross git git-buildpackage postgresql libtirpc-dev:arm64 \
+    && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends wget ca-certificates gnupg quilt distcc dpkg-cross qemu-user-static binfmt-support git git-buildpackage postgresql libtirpc-dev:arm64 \
         gcc-aarch64-linux-gnu binutils-aarch64-linux-gnu libc6-dev-arm64-cross g++-aarch64-linux-gnu \
     && rm -rf /var/lib/apt/lists/* \
     && rm -rf /tmp/* /var/tmp/* /var/log/*

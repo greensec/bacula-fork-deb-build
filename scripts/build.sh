@@ -85,6 +85,16 @@ fi
 # >= 4.2.1) - allow fetching, our builds always have network access
 sed -i 's/dh_auto_configure -- /dh_auto_configure -- -DFETCHCONTENT_FULLY_DISCONNECTED=OFF /' debian/rules
 
+# cross builds need to execute target-arch binaries (:arm64 package postinst
+# scripts, cmake probing the target python interpreter) - enable the qemu
+# binfmt handler; the container runs --privileged so binfmt_misc is writable
+if [ "${DEB_HOST_ARCH}" != "$(dpkg --print-architecture)" ] && command -v update-binfmts >/dev/null; then
+  QEMU_ARCH="${DEB_HOST_ARCH}"
+  [ "${QEMU_ARCH}" = "arm64" ] && QEMU_ARCH="aarch64"
+  mount -t binfmt_misc binfmt_misc /proc/sys/fs/binfmt_misc 2>/dev/null || true
+  update-binfmts --enable "qemu-${QEMU_ARCH}" 2>/dev/null || true
+fi
+
 # install build dependencies for distributions where the bareos apt repo no
 # longer exists - resolved from this tag's debian/control via a minimal dsc
 if [ -n "${BAREOS_DSC_BUILD_DEPS}" ]; then

@@ -11,7 +11,7 @@ ARG DEBIAN_FRONTEND=noninteractive
 RUN	set -e \
     && dpkg --add-architecture arm64 \
     && apt-get update \
-    && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends wget ca-certificates gnupg quilt distcc dpkg-cross \
+    && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends wget ca-certificates gnupg quilt distcc dpkg-cross qemu-user-static binfmt-support \
         gcc-aarch64-linux-gnu binutils-aarch64-linux-gnu libc6-dev-arm64-cross g++-aarch64-linux-gnu \
     && rm -rf /var/lib/apt/lists/* \
     && rm -rf /tmp/* /var/tmp/* /var/log/*
