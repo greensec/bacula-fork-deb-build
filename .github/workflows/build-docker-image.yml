@@ -8,9 +8,8 @@ on:
         type: choice
         description: 'Debian/Ubuntu Version'
         options:
+          - 'trixie'
           - 'bookworm'
-          - 'bullseye'
-          - 'buster'
         required: true
       arch:
         type: choice

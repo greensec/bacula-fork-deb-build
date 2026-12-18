@@ -2,10 +2,11 @@
 Debian build of the `unnamed` bacula (as its name is a registered trademark) fork.
 
 ## Currently supported debian versions:
- * stretch (only old and outdated version)
- * buster (only old and outdated version)
- * bullseye
  * bookworm
+ * trixie
+
+Older releases (stretch, buster, bullseye) remain available in the repository
+but are no longer built.
 
 ## How to add this repository:
 

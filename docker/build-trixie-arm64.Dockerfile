@@ -1,4 +1,4 @@
-FROM debian:bullseye-slim
+FROM debian:trixie-slim
 
 ADD assets/dpkg_nodoc /etc/dpkg/dpkg.cfg.d/90_nodoc
 ADD assets/dpkg_nolocale /etc/dpkg/dpkg.cfg.d/90_nolocale
@@ -18,11 +18,9 @@ RUN	set -e \
 
 # install package deps
 RUN set -e \
-    && echo "deb-src http://deb.debian.org/debian bullseye main" >/etc/apt/sources.list.d/bullseye-source.list \
-    && echo "deb http://http.debian.net/debian bullseye-backports main" >/etc/apt/sources.list.d/bullseye-backports.list \
-    && echo "deb http://download.bareos.org/current/Debian_11 /" > /etc/apt/sources.list.d/bareos.list \
-    && echo "deb-src http://download.bareos.org/current/Debian_11 /" >> /etc/apt/sources.list.d/bareos.list \
-    && wget -O- "https://download.bareos.org/current/Debian_11/Release.key" | apt-key add - \
+    && echo "deb-src http://deb.debian.org/debian trixie main" >/etc/apt/sources.list.d/trixie-source.list \
+    && echo "deb http://deb.debian.org/debian trixie-backports main" >/etc/apt/sources.list.d/trixie-backports.list \
+    && wget -O- http://download.bareos.org/current/Debian_13/add_bareos_repositories.sh | bash \
     && apt-get update \
     && DEBIAN_FRONTEND=noninteractive apt-get install -y git git-buildpackage cmake \
     && DEBIAN_FRONTEND=noninteractive apt-get build-dep -y --host-architecture arm64 bareos \
