@@ -2,7 +2,7 @@
 Hash: SHA512
 
 Codename: bookworm-legacy
-Date: Sat, 19 Dec 2026 00:24:49 UTC
+Date: Sat, 19 Dec 2026 00:25:36 UTC
 Architectures: amd64 arm64
 Components: main
 Description: greensec/bacula-fork-deb-build
@@ -10,36 +10,36 @@ MD5Sum:
  83b479d60d2ab9238d4ee2529f56118e 32816 main/binary-amd64/Packages
  1c03fcb2fdf9ba4f3a7addefc0e3a149 6394 main/binary-amd64/Packages.gz
  c8a7ecec259dd151e51787e177ff1422 80 main/binary-amd64/Release
- 6cd3ac1b76bde6d2fa0a636e117980e7 652 main/binary-arm64/Packages
- a047eda37802bb30c7a3afa38a38b0b3 461 main/binary-arm64/Packages.gz
+ 23e7427579585d84dc7c4a11cb8958df 32815 main/binary-arm64/Packages
+ adc5c1a828492e00f18c4f01ee41c79d 6400 main/binary-arm64/Packages.gz
  dd785320eacc9760d45287a982aedaa2 80 main/binary-arm64/Release
 SHA1:
  b3f2214e48f0e2db53d3402095515a46e4703d48 32816 main/binary-amd64/Packages
  93e376b13796ef58269d30f39a066b8821ef45c8 6394 main/binary-amd64/Packages.gz
  6ecbe32ac4e26453096e4d1b31561813d8ef7052 80 main/binary-amd64/Release
- 9cf9e4fcda877672cd041f6c7adb19cd4115cc2b 652 main/binary-arm64/Packages
- 4f19109334985c57679032321c9af8055236393f 461 main/binary-arm64/Packages.gz
+ 0b120ceb0bf846eb0aa6f7f549acde32e3612321 32815 main/binary-arm64/Packages
+ 91039d2eff9f0e6e6685f1ced6237c3c31a59f0d 6400 main/binary-arm64/Packages.gz
  bb968a24519d5a7a32c087ca673d30558f83ec97 80 main/binary-arm64/Release
 SHA256:
  2d97e0831aaba68f8c16f385e2e85177f5f20ba3a15aab91418fc3c5f826943e 32816 main/binary-amd64/Packages
  43fe03ff0d5ce270ded47414c10518ff090e6ff0a89ee407d58fc0d143395ae5 6394 main/binary-amd64/Packages.gz
  084ef64666deb6f4717d923bb0fb38510ac8b1d20eb1446fe10b003809be8b75 80 main/binary-amd64/Release
- 72475f599325b8a0e553e2dfc1949e5009d69c5507a19f017f6a8bc04fd8919f 652 main/binary-arm64/Packages
- f553f6fd187f3cb2b08db4e92cb6f1ef43df8a815a093b5e60509f851b308c48 461 main/binary-arm64/Packages.gz
+ 978ed8a24d668b45a1da9ad5e8b674c3f8ebd3be4a4cbbb3f20133cf6233895b 32815 main/binary-arm64/Packages
+ 3cd4b2fa8b9b1c78cef530ee437723b5dfe89480ac32fff2bb05bf2c768e84cc 6400 main/binary-arm64/Packages.gz
  2fcfdccdf0714452b84f43ce57726101771352df8b734d7cd868dce8b5a3a091 80 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE2ULbBj4dMU0J5fOKN2B/7oh8UgYFAmslztEACgkQN2B/7oh8
-UgbxFw//bNpMfIyB9Vc/ZEQNA67YN5NzDhZYOBdfGXJxhrChaMX+snu/1EEdfJe2
-tCKeH2y/hcOPYU9INhC4P0J0vjdMb6q9OX2oL4KzK4bCNQpZjbw7I4+c2WUpu8hC
-jx5wgrNmCiO8BSov02PY2UdSXvPTIOg0BAA3ZWtC9N7cwLGdxxLK9kcVk7cVn+bb
-SGnR3+qSyl4F+8DTmkpZEGYbMUhxpEERZVH0cJ3ALsQB6nKKD+Wi+plDyAa0aw1K
-Z5+Fx9UNIPvYdJj9DQU8Z19hK+t9RqP8NtAn1PKnv+zm4g6/Xv1Z+zvY9z2nO78q
-tWHhn3xGfNgm3iekn7R9xlrNcdB5Q0EpEmTmJx/bnzBMglk+d0a4KmEp7I6NSpEt
-w9/ikdg5TXWtEim1eULEEci+noJ3R9b2JISPAhH2nvCHUDvCH+jxiC6fVBJ6K/3R
-4Ssbp0jkKKavDLVUcPkIsH+XVRH+x38IDt1fyPi2/cFIAVfQl38ULbE8l0IW9A3p
-TaVbZTwMBjjzDFN33cdW5Vn2nlMbOwQCEmUTE8fcI8H1kTzGvxe3I7k2XvRjCFiT
-jwbI75gyZD7MAnAXjSMUmV/Ll49dNO9VbDi3kW4QMlaRsMuw/lbX6EsIUpic4Pu4
-8zokGtK98HAZtyE6ZUJbWSQwu7Y8tcieKbmJImd8OGKrcj7yyUw=
-=onuQ
+iQIzBAEBCgAdFiEE2ULbBj4dMU0J5fOKN2B/7oh8UgYFAmslzwAACgkQN2B/7oh8
+UgYbiRAAta08wQCzJ9khkHfI/G9+n0N8ve2o7g4fBJ4qL+SMV+b1RQmJ1AyiUjTi
+izpU12BDSx2ubjvVZ/Pg0kqv9sZmSojESqvanIN3FmDAj+xB+nIRc2od38wTpHyy
+xtyMhl5YQ7dA5Kp9vMZaAksqGVmUzvcdhZ3LqGXFVFm/RwTnAMaevFtfzRToVve7
+RZmrxAfxVsHvoqQ4m/B3Z0OWm1+vOj83QKR+oH63201Xa+aHvgQptHfitQbRqAUT
+1NxJUPyWf5zqp9wtvxCSMYYXnCt/upf9jeJnoX97YVHEE/5WuONcZRI2uL+Bbazw
+xfEijegyZ+/FEDr9If70taAQ1gAvvKt7PMICmI4ImRJ4lW8LGhW2WWPq/GlYQ5dw
+1Dl4FQuiRX2EhXjpDkeprkX+ANOi613ioSX+MGzLbTAlNhFrdbvqw/OZw1DVdThv
+G1BYNAyCWMi4ID0dDuDkLKfcknVOvhsaXTChJhWjWlc/5xlflJ0X0JthcFuJ5Jz1
+K8kz0xUkxrNtNgpzoPVQZULVd4kZR5l89kiWyEcBBwFVPvvpzgbB71duXmGT+Ghq
+9Lr4262PtI07303vBoMCqXvOEma5vnE77D7/j/Do3K64x9eE0IHWmcZwnpnZBXgg
+IuRiOYAbzdFbE2haf/1mnABdwDelr4meSolFRrPI+hOlnAeGIwo=
+=f0uc
 -----END PGP SIGNATURE-----

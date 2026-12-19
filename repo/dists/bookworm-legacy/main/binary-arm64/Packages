@@ -1,3 +1,733 @@
+Package: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 133
+Depends: bareos-director (= 23.1.10-bookworm), bareos-storage (= 23.1.10-bookworm), bareos-client (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos_23.1.10-bookworm_arm64.deb
+Size: 50964
+SHA256: 05d57bec1989a67ebcaf3aa1850046e59027a8a01dd4d03618a3c1b3eef06341
+SHA1: db949e1be65412314beb47258f70fece0d0b0cda
+MD5sum: 0636f579c82a9bad0ff2a1b3a7c97e81
+Description: Backup Archiving Recovery Open Sourced - metapackage
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ It is efficient and relatively easy to use, while offering many advanced
+ storage management features that make it easy to find and recover lost or
+ damaged files. Due to its modular design, Bareos is scalable from small
+ single computer systems to networks of hundreds of machines.
+ .
+ This metapackage installs the entire suite of Bareos applications: job
+ scheduling, storage control, node connector, and administrative console.
+
+Package: bareos-bconsole
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 673
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libreadline8 (>= 6.0), libstdc++6 (>= 11)
+Conflicts: bacula-console
+Replaces: bacula-console
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-bconsole_23.1.10-bookworm_arm64.deb
+Size: 133692
+SHA256: 071f5211b997d29e2390056062451f15ebff6cb4886259a5a8d9f20f305e2b4d
+SHA1: 284f8e7591410e1a8da28427e59610e6444fca05
+MD5sum: 8740f0531667fc140fa7a142f719ca19
+Description: Backup Archiving Recovery Open Sourced - text console
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The management console allows the administrator or user to
+ communicate with the Bareos Director.
+ .
+ This package provides the text-interface version of the console.
+
+Package: bareos-client
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 133
+Depends: bareos-bconsole (>= 23.1.10-bookworm), bareos-filedaemon (>= 23.1.10-bookworm)
+Suggests: bareos-traymonitor
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-client_23.1.10-bookworm_arm64.deb
+Size: 50820
+SHA256: 0fd0865ce211dbc3e671870837035a70caa43d9f72af9882f0bce11a168a5ab0
+SHA1: 9c7dba2fd9599dbd5621c61f04a146346da9d77e
+MD5sum: 16b2f6f86e9ca8ebc630450a252c6b07
+Description: Backup Archiving Recovery Open Sourced - client metapackage
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The package is a metapackage for client installations (file daemon and
+ console).
+
+Package: bareos-common
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 3495
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser, coreutils, findutils, grep, gawk, libc-bin, passwd, openssl, sed
+Depends: libacl1 (>= 2.2.23), libc6 (>= 2.34), libgcc-s1 (>= 4.5), libjansson4 (>= 2.14), liblzo2-2 (>= 2.02), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libtirpc3 (>= 1.0.2), zlib1g (>= 1:1.2.0)
+Conflicts: bacula-common, bacula-director-common
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-common_23.1.10-bookworm_arm64.deb
+Size: 922840
+SHA256: 37b42f706b025078b0dbfa2a211b8a4a1d360c107fe7db49560648687b53f2b3
+SHA1: d570e6c2187e73aca32b5e031f7b0dc985a19953
+MD5sum: ed539683bf8f7af66804102dca6133c6
+Description: Backup Archiving Recovery Open Sourced - common files
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides files that are useful for other Bareos packages.
+
+Package: bareos-contrib-director-python-plugins
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 144
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-director-python3-plugin (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-contrib-director-python-plugins_23.1.10-bookworm_arm64.deb
+Size: 53072
+SHA256: e10b13a8695d0d4c7196ddcba58ec3ce405667e2d801292d561bde4fe732d913
+SHA1: 7c5686aa619e5bf1810e380ab6eeb0d3cb31c6a6
+MD5sum: b66c1bff8a13de6c89654966f0fee08b
+Description: Backup Archiving Recovery Open Sourced - contributed Director plugins
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides additional Bareos Director Python plugins, not part of the Bareos project.
+
+Package: bareos-contrib-filedaemon-python-plugins
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 274
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-filedaemon-python3-plugin (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-contrib-filedaemon-python-plugins_23.1.10-bookworm_arm64.deb
+Size: 70800
+SHA256: 2ed8d71386973bfa7f294d8d28dc298f37bd959876e75aaf299916085928a202
+SHA1: 174512c894b7c7c2a309288fe8a799e2eb2dfa11
+MD5sum: 94131ab27dd4721e34c14a9430225f92
+Description: Backup Archiving Recovery Open Sourced - contributed File Daemon plugins
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides additional File Daemon Python plugins, not part of the Bareos project.
+
+Package: bareos-contrib-tools
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 160
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: python3-bareos, bareos-filedaemon
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-contrib-tools_23.1.10-bookworm_arm64.deb
+Size: 56856
+SHA256: a49d6134a7964697f0852d734e5cbb9c3de42f18f27324ba1f424abd0f70a8fd
+SHA1: 283730bf36a2662e2584538a217be943e2323aef
+MD5sum: 4809d072bc9b729db90362459676662e
+Description: Backup Archiving Recovery Open Sourced - contributed tools
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides some additional tools, not part of the Bareos project.
+
+Package: bareos-database-common
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 432
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-database-postgresql (= 23.1.10-bookworm), dbconfig-common, lsb-base (>= 3.2-13), libc6 (>= 2.17), libgcc-s1 (>= 3.0), libpq5, libstdc++6 (>= 11)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-database-common_23.1.10-bookworm_arm64.deb
+Size: 129772
+SHA256: af289e7dc6ab12962a9c18e7df98d94fa5c6e20e42fd7a44f39a83917f86a28e
+SHA1: 7dfd324e0898f7063621d6880a83c08bba36b1d2
+MD5sum: 580a7f982d46e2d3559ffbe1a8efe251
+Description: Backup Archiving Recovery Open Sourced - common catalog files
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides generic abstraction libs and files to connect the Bareos
+ Director daemon to a database.
+
+Package: bareos-database-postgresql
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 288
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: dbconfig-pgsql | dbconfig-no-thanks, lsb-base (>= 3.2-13), postgresql-client
+Suggests: postgresql
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-database-postgresql_23.1.10-bookworm_arm64.deb
+Size: 60416
+SHA256: 7e9be4a5aba2c9943cd166e6effa9f54487d5238a4a9d12d8cb188a7cc61904f
+SHA1: 152679c276ddd8e1ea035b390abe4d97d63a2b3c
+MD5sum: 497bccdb71ad6228f2133ac6f3a3184e
+Description: Backup Archiving Recovery Open Sourced - PostgreSQL backend
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the functionality to connect the Bareos Director
+ daemon to a PostgreSQL database.
+
+Package: bareos-database-tools
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 887
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-database-common (= 23.1.10-bookworm), lsb-base (>= 3.2-13), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libssl3 (>= 3.0.0), libstdc++6 (>= 11)
+Conflicts: bacula-sd-mysql, bacula-sd-pgsql, bacula-sd-sqlite3
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-database-tools_23.1.10-bookworm_arm64.deb
+Size: 224424
+SHA256: 5f24a2797cde7638f725ee257fb04d3d82e394a4b128fb6276acdd2023662e02
+SHA1: eea1393ccd8e53e7b9a9b74cc1eb06239592888e
+MD5sum: 8f353fd23532b8658245e676ca9ea2bd
+Description: Backup Archiving Recovery Open Sourced - database tools
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides tools that requires access to the Bareos database.
+
+Package: bareos-director
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 1545
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser
+Depends: bareos-common (= 23.1.10-bookworm), bareos-database-common (= 23.1.10-bookworm), bareos-database-tools, lsb-base (>= 3.2-13), lsof, bsd-mailx | mailx, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libssl3 (>= 3.0.0), libstdc++6 (>= 11)
+Recommends: logrotate
+Conflicts: bacula-director
+Replaces: bacula-director
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-director_23.1.10-bookworm_arm64.deb
+Size: 465364
+SHA256: 86d34241ca56cce73c96fc968f5c3faa11c1106576a354c37686584f0112a841
+SHA1: a77228da3eb4d43d58bd0041be0f75ad42362eb4
+MD5sum: ffd02de2177f201a6131370372667d38
+Description: Backup Archiving Recovery Open Sourced - director daemon
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The Bareos Director service supervises all the backup, restore, verify and
+ archive operations. It can run as a daemon or as a foreground service which
+ administrators can use to schedule backups and recover files.
+ .
+ This package contains the Bareos Director daemon.
+
+Package: bareos-director-python-plugins-common
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 147
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-director-python-plugins-common_23.1.10-bookworm_arm64.deb
+Size: 52964
+SHA256: 1d3aac68a2c17fff129760837037717fa5ac4cb3fc44011bc0e10886958d3355
+SHA1: 287dac2541ad68f3e454febdb7ba4a3c3e4f8209
+MD5sum: c94eaea8a381a271b3adc6e4fa09efd5
+Description: Backup Archiving Recovery Open Sourced - director Python plugin common files
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides common files for both Python director plugins.
+
+Package: bareos-director-python3-plugin
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 272
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-director (= 23.1.10-bookworm), bareos-director-python-plugins-common (= 23.1.10-bookworm), libc6 (>= 2.17), libgcc-s1 (>= 3.0), libpython3.11 (>= 3.11.0), libstdc++6 (>= 5.2)
+Conflicts: bareos-director-python-plugin
+Replaces: bareos-director-python-plugin
+Provides: bareos-director-python-plugin (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-director-python3-plugin_23.1.10-bookworm_arm64.deb
+Size: 64412
+SHA256: aaa5a0e358a132bf35a44766b6df979299f3ff02b09e76ea5713dc6aaa579712
+SHA1: 5100575f0c90d3f26aae94b4d1f097d391eecf91
+MD5sum: 07b82dfa1caea1dd40b4114e3c88890e
+Description: Backup Archiving Recovery Open Sourced - director Python plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Python plugin for the director.
+
+Package: bareos-filedaemon
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 759
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser
+Depends: bareos-common (= 23.1.10-bookworm), lsb-base (>= 3.2-13), lsof, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libstdc++6 (>= 12), zlib1g (>= 1:1.1.4)
+Conflicts: bacula-fd
+Replaces: bacula-fd, bareos-universal-client
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-filedaemon_23.1.10-bookworm_arm64.deb
+Size: 222012
+SHA256: f57f9e5599255706ead8d0bdf087df36b3ab294e8220bb0bf078fa6e3fd41f5f
+SHA1: 3d69badbe8ea24d1e35f96ddab2135d937d5a842
+MD5sum: 4a03f1deeb67e46aa9797c83f2facfba
+Description: Backup Archiving Recovery Open Sourced - file daemon
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The file daemon has to be installed on the machine to be backed up. It is
+ responsible for providing the file attributes and data when requested by
+ the Director, and also for the file system-dependent part of restoration.
+ .
+ This package contains the Bareos File daemon.
+
+Package: bareos-filedaemon-ldap-python-plugin
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 162
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-filedaemon-python3-plugin (= 23.1.10-bookworm), python3-ldap
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-ldap-python-plugin_23.1.10-bookworm_arm64.deb
+Size: 55752
+SHA256: ff70f4c96e1daf201de3e312c92e731acd06dad5c9366c444e9e54fbf40dab2e
+SHA1: ebde44af6a208b90a83888d4f60cdc1edb70dd09
+MD5sum: 209b8507f48eac60f8d60af9ffaabd1d
+Description: Backup Archiving Recovery Open Sourced - file daemon LDAP plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the LDAP Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-libcloud-python-plugin
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 197
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-filedaemon-python3-plugin (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-libcloud-python-plugin_23.1.10-bookworm_arm64.deb
+Size: 60196
+SHA256: 0d5ccb5e923f32ff8a00b0273b775b96c0b1c949a3d977170817142daf448f16
+SHA1: a6d28ae1bf7ae6cafeb287438b1f0a1c54fc76ac
+MD5sum: 2cca4e6a85f3fd44aaf8512699dc5dd9
+Description: Backup Archiving Recovery Open Sourced - file daemon Apache Libcloud plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Apache Libcloud Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-mariabackup-python-plugin
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 156
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-filedaemon-python3-plugin (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-mariabackup-python-plugin_23.1.10-bookworm_arm64.deb
+Size: 55596
+SHA256: 908bcc46258bdc9edf4d1a322d8b6630c27085698c6ce83b915f43e6d37e0398
+SHA1: 56e04b5b169f98797dc684cc399b6d26214feae1
+MD5sum: a3bc8c70d6f39f08f69f8c49a15876ae
+Description: Backup Archiving Recovery Open Sourced - file daemon Mariabackup plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Mariabackup Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-percona-xtrabackup-python-plugin
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 156
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-filedaemon-python3-plugin (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-percona-xtrabackup-python-plugin_23.1.10-bookworm_arm64.deb
+Size: 55656
+SHA256: 9c2b2a3391d2c70e9a2fa65f4067723293282cc4ade22779f6435aba2daee89c
+SHA1: 83c6314b036f93dc193f198cd1d8924a46e09121
+MD5sum: a409e0927b02510f12c1a98af5c335c9
+Description: Backup Archiving Recovery Open Sourced - file daemon Percona XtraBackup plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Percona XtraBackup Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-postgresql-python-plugin
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 234
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-filedaemon-python3-plugin (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-postgresql-python-plugin_23.1.10-bookworm_arm64.deb
+Size: 68284
+SHA256: 461a252145cca4690f6acaa24f76339c0365610139757f7f55aea20afa429a46
+SHA1: 5b25a963eb068fb47a55f08758c31058142dd0e2
+MD5sum: 33e49cc3e8d480f8177c003178d7b012
+Description: Backup Archiving Recovery Open Sourced - file daemon PostgreSQL plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the PostgreSQL Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-python-plugins-common
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 184
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-python-plugins-common_23.1.10-bookworm_arm64.deb
+Size: 58856
+SHA256: 7696d64b1903dce4357f058bcef585bcfa29a157fe857b8fe5aab16c4a5d1409
+SHA1: 1203accc07d364bcda24abee8d6e034f7e885c8a
+MD5sum: 92296a7f532d1db3e2afc83c3cdd8033
+Description: Backup Archiving Recovery Open Sourced - file daemon Python plugin common files
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides common files for Python filedaemon plugins.
+
+Package: bareos-filedaemon-python3-plugin
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 343
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-filedaemon (= 23.1.10-bookworm), bareos-filedaemon-python-plugins-common (= 23.1.10-bookworm), bareos-common, libc6 (>= 2.17), libgcc-s1 (>= 3.0), libpython3.11 (>= 3.11.0), libstdc++6 (>= 5.2)
+Recommends: python3-dateutil
+Conflicts: bareos-filedaemon-python-plugin (<< 20.0.0)
+Replaces: bareos-filedaemon-python-plugin
+Provides: bareos-filedaemon-python-plugin (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-python3-plugin_23.1.10-bookworm_arm64.deb
+Size: 78320
+SHA256: cb70d39c3953d6b61e2b8a77b5142e15de0ddce482001f51be4892c5818db7cf
+SHA1: a83cb353d591668b7431b046f9111561d3a89060
+MD5sum: 69b392546aff1b7c14521fe9441112fa
+Description: Backup Archiving Recovery Open Sourced - file daemon Python plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Python plugin for the filedaemon.
+
+Package: bareos-storage
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 711
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser
+Depends: bareos-common (= 23.1.10-bookworm), lsb-base (>= 3.2-13), lsof, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)
+Recommends: bareos-tools
+Conflicts: bacula-sd
+Breaks: bareos-storage-tape (<< 14.2.6~)
+Replaces: bacula-sd
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage_23.1.10-bookworm_arm64.deb
+Size: 192736
+SHA256: 2e9825fb71d66259db2075a5e5acdeeee14018d03562d399dc829f71cc812c16
+SHA1: 6593aecb91830526d2034f44cee53b75d1aec231
+MD5sum: cd1303b924cb81e8b6e8a1785e3498bc
+Description: Backup Archiving Recovery Open Sourced - storage daemon
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The storage daemon performs the storage and recovery of the file
+ attributes and data to the physical media; in other words, it is
+ responsible for reading and writing the backups.
+ .
+ It runs on the machine which has access to the backup device(s) - usually
+ a tape drive, but alternatively other storage media, such as files.
+
+Package: bareos-storage-dedupable
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 339
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-storage (= 23.1.10-bookworm), lsb-base (>= 3.2-13), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage-dedupable_23.1.10-bookworm_arm64.deb
+Size: 96044
+SHA256: 6723c041a4baa4d796759ad3bd6a54021946ecd4aa1c1993a4ebd54cfe00690d
+SHA1: 3e5155e4ad590b62ccf4cf865e26893a972d2a7d
+MD5sum: 801016e6ee03d1b6e9c227d198764baf
+Description: Backup Archiving Recovery Open Sourced - storage daemon DEDUPABLE backend
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package contains the Storage backend for DEDUPABLE files.
+ This package is only required, when a resource "Archive Device = dedup"
+ should be used by the Bareos Storage Daemon.
+
+Package: bareos-storage-droplet
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 540
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-storage (= 23.1.10-bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libjson-c5 (>= 0.15), libssl3 (>= 3.0.0), libstdc++6 (>= 11), libxml2 (>= 2.7.4)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage-droplet_23.1.10-bookworm_arm64.deb
+Size: 167636
+SHA256: b58120415f2fb2c9329b42b00f028e78633fa784583fd7d413feb663fdd72889
+SHA1: 96d59bf51753ff908b648236110220e43a3d09d7
+MD5sum: 960e2606f8a441eb3beb791e777c1b61
+Description: Backup Archiving Recovery Open Sourced - storage daemon droplet backend
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the droplet backend for the storage daemon.
+
+Package: bareos-storage-fifo
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 210
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-storage (= 23.1.10-bookworm), lsb-base (>= 3.2-13), libc6 (>= 2.17), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage-fifo_23.1.10-bookworm_arm64.deb
+Size: 60216
+SHA256: cff16c784d489c31578d8cda3a5c976cb17e758cd72c0fbf45edb530c91db562
+SHA1: b875f7f1df7c42cc0bccf268e12941f3c4358a43
+MD5sum: 85ac59adf9f7acdd5d7e8dd555a3a6b3
+Description: Backup Archiving Recovery Open Sourced - storage daemon FIFO backend
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package contains the Storage backend for FIFO files.
+ This package is only required, when a resource "Archive Device = fifo"
+ should be used by the Bareos Storage Daemon.
+
+Package: bareos-storage-python-plugins-common
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 145
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-storage-python-plugins-common_23.1.10-bookworm_arm64.deb
+Size: 52800
+SHA256: ffa1bdc785ddbaef98a4fc98b539dcbed8c61030fd821f0dfc7ec66a312279d2
+SHA1: 94dd73c77ed73811aea62e8924ee9205ee818e62
+MD5sum: d2574f8f7c6c7ce1ad216c6f25567299
+Description: Backup Archiving Recovery Open Sourced - storage daemon Python plugin common files
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides common files for Python storagedaemon plugins.
+
+Package: bareos-storage-python3-plugin
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 272
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), bareos-storage (= 23.1.10-bookworm), bareos-storage-python-plugins-common (= 23.1.10-bookworm), libc6 (>= 2.17), libgcc-s1 (>= 3.0), libpython3.11 (>= 3.11.0), libstdc++6 (>= 5.2)
+Conflicts: bareos-storage-python-plugin
+Replaces: bareos-storage-python-plugin
+Provides: bareos-storage-python-plugin (= 23.1.10-bookworm)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-storage-python3-plugin_23.1.10-bookworm_arm64.deb
+Size: 64376
+SHA256: d6908dfdefef9cbbb067b419f8c30c5d65e4bd41b98fb2ea6c41740f7e35a147
+SHA1: a2a42849359ffa81d96968e1540ecc8d223e9936
+MD5sum: 3456d74077c5045cd38fc619f87d6fc8
+Description: Backup Archiving Recovery Open Sourced - storage daemon Python plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Python plugin for the storage daemon.
+
+Package: bareos-storage-tape
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 1021
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser
+Depends: bareos-common (= 23.1.10-bookworm), bareos-storage (= 23.1.10-bookworm), lsb-base (>= 3.2-13), mtx, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)
+Recommends: mt-st
+Suggests: scsitools, sg3-utils
+Breaks: bareos-storage (<< 14.2.6~)
+Replaces: bareos-storage (<< 14.2.6~)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage-tape_23.1.10-bookworm_arm64.deb
+Size: 232564
+SHA256: 77e7bdac898026987204bca086ca74ac99b5160c950df4e60d74016744aacfb9
+SHA1: ebec6b08b4e9d0fd8d91d510e9953faa713ef41e
+MD5sum: 7649280b502def2d7babe4e254127b32
+Description: Backup Archiving Recovery Open Sourced - storage daemon tape support
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The storage daemon performs the storage and recovery of the file
+ attributes and data to the physical media; in other words, it is
+ responsible for reading and writing the backups.
+ .
+ It runs on the machine which has access to the backup device(s) - usually
+ a tape drive, but alternatively other storage media, such as files.
+ .
+ This adds the tape specific support files for the storage daemon.
+
+Package: bareos-tools
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 3043
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libssl3 (>= 3.0.0), libstdc++6 (>= 12), zlib1g (>= 1:1.1.4)
+Conflicts: bacula-sd, bacula-sd-mysql, bacula-sd-pgsql, bacula-sd-sqlite3
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-tools_23.1.10-bookworm_arm64.deb
+Size: 438608
+SHA256: cdd258b6ae24a8971f22a742d9fbe88e5c07040a8218417203812371977fb043
+SHA1: 7b249cee184886962bc353b4f42966de41e8126f
+MD5sum: 40e139a2ac884d2621dcda8faeaee733
+Description: Backup Archiving Recovery Open Sourced - common tools
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides some additional tools, mostly to work directly with
+ Bareos storage volumes.
+
+Package: bareos-traymonitor
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 620
+Depends: bareos-common (= 23.1.10-bookworm), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libqt6core6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11)
+Suggests: kde | gnome-desktop-environment
+Conflicts: bacula-traymonitor
+Replaces: bacula-traymonitor
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-traymonitor_23.1.10-bookworm_arm64.deb
+Size: 193480
+SHA256: 8068712c73355cc8dc99bfccb65252dcf9e3002e1d184709058b37861b74be97
+SHA1: b6a6aa7237b7fb58851ff569d5a45b06e018b243
+MD5sum: 075309da9e84dc66b6b2eef4e02c391c
+Description: Backup Archiving Recovery Open Sourced - tray monitor
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides a tray monitor for the Bareos backup system. It is
+ FreeDesktop-compatible, which means it will work under both KDE and
+ GNOME.
+ .
+ The monitor constantly displays the status of Bareos.
+
 Package: bareos-webui
 Source: bareos
 Version: 23.1.10-bookworm
