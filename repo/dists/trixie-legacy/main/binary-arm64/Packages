@@ -1,0 +1,18 @@
+Package: bareos-webui
+Source: bareos
+Version: 23.1.10-trixie
+Architecture: all
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 23142
+Depends: apache2 | httpd, php-fpm (>= 7.3), php-date, php-intl, php-json, php-curl
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-webui_23.1.10-trixie_all.deb
+Size: 4119464
+SHA256: 77dbb68c0fb5436b96e290dd8c1098d254cbb2312fd28b671b9972ad51b31c36
+SHA1: 965307ee8bca8bf2b57bb7c386385df3e40ed842
+MD5sum: 3f8c8df6fc426909f9d106d4f8d7ec99
+Description: Backup Archiving Recovery Open Sourced - webui
+ This package contains the Bareos WebUI.
+

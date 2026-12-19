@@ -2,7 +2,7 @@
 Hash: SHA512
 
 Codename: buster
-Date: Sat, 19 Dec 2026 00:25:36 UTC
+Date: Sat, 19 Dec 2026 00:26:18 UTC
 Architectures: amd64 arm64
 Components: main
 Description: greensec/bacula-fork-deb-build
@@ -29,17 +29,17 @@ SHA256:
  2fcfdccdf0714452b84f43ce57726101771352df8b734d7cd868dce8b5a3a091 80 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE2ULbBj4dMU0J5fOKN2B/7oh8UgYFAmslzwAACgkQN2B/7oh8
-UgZKaQ//W75ptd+q3PC4ud3mRJpjXORoDKKsM+yGoEeloc30nGqKtV8XGpVjj9Kw
-s8n18Wmv/GTBtPYtoz0G1Accg15m8uYbKDUFj8RWS60oaEIewgi81bZkLcuk932O
-DJRsvkYXgQxIWbdVNxRDpiBqkwa5sVDWArsUbq+AC8cm+xrBjQQF4PkhxRYR8g4U
-yVyezzmSb0vwqzHtDTdKAl4ML6JRVpRvuFNpBvPTsMgupQ/fDABnChlpDHPJFHqJ
-uwKc+OCXQB8NoeGgu6lrhDPBg4Tzqv4JgxTRfuOt7L7mtq29kLNWGEHm5Yr1qLg4
-gC99sUdMoi6gK7/Q4m/PlRKkIm+xpFq33WXvDLBDIhqnshH3ObgcZpQpB7hbhh3C
-4YpAEWKKg/cK8fKAU31b/goYtaj1BzQljVTYN9fx0NsSnpI3ItDH4aUQkUr5kN5/
-ChkK9NMsvoU8pPJsVQTiwWVEJ8UHQ9y/q9qt/uWOgjRHvtK4xMnz0lM88Ag8cAt1
-GrHVlnwll9/XEspjyfQgrA5ACBevynqNgGcm51wmmGA1aFeuBTLpAONm4cseEeFz
-6PqYgHOxlQbwlAhrfyFgfRF7Zwik1teTxwxn58NiuOoprUIrmyGltJZcOyVlNyB2
-2hllcCfHavtLzsxlEKPpG8OY/JF1hq9B3kipDUkBzCI46kUIO5w=
-=XKIA
+iQIzBAEBCgAdFiEE2ULbBj4dMU0J5fOKN2B/7oh8UgYFAmslzyoACgkQN2B/7oh8
+UgYG5hAAtuk+fpil+TmvFC9zpx5hFLZK+o/fuHPFWf4p863d7yN+Ql8c30gLQrsm
+ZuwQIbV7YhWCVjSU9htE5n5gRXkQmkUJ7jKvmvkbaJrsZdr500i7W1zK3vzgPMnI
+MW4mRGVixyo5F53dIpFrwrRL6MhqugBqd/wPtGvlDC/rd/McwgvRWcq/837/3/oq
+LdJeRmUgUfVEOLPU0bxGrmgFZI694vMgciQgvVyQllE2uX1+jHLrz/CGCYW7URPp
+dyVrGlsNvtGC4FvOkWQSrYpK2ztJpdO8itZSGGj4UsbgRFW8JbuAY3EZB2g6zKQq
+WptWVyncqeFT19NAVK4F+ynzas/DIfKGPC1rHuuYkE69wItOfynHHXD5l25NVZZr
+EViCEbZq2ULgr7bV9xHGfDNjisEdp0my8wcTN4NGW9CmSvOM3LIMxuw9yArc84D8
+pp7amBwjIcisi6AKeCcYWCdYntiT7GbHMDy0Lrzmv/90e6kx35Lhawmi8MODo7yF
+PPz+bkgNx8ap4rcbKlCzLlOeWZKsf9wTsU2KNyO+wuJY4f9VoeuZuTx1NRyGH1WB
+sAFmzgqhakqDQWsz5K2R8JCLn3F3a7j5mikCVpVgnUUx35Uzl+sJrxa/pRXTssrS
+GMkMH+MHdVsomFy6Z7Fjc3Ox86MhApcCVSLfU0sV1X7pMbMlvus=
+=kvLP
 -----END PGP SIGNATURE-----
