@@ -1,3 +1,867 @@
+Package: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 154
+Depends: bareos-director (= 26.0.0-trixie), bareos-storage (= 26.0.0-trixie), bareos-client (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos_26.0.0-trixie_arm64.deb
+Size: 63920
+SHA256: 2b6a67c631e42bb07f5aafb130e7539c9c75e59b06bfbdf5e2832d3219d953bb
+SHA1: 1e50936b89f2dcc4a9a9814dc839f2e65c4a8ddb
+MD5sum: 948e18503448866cac9358c84195dd76
+Description: Backup Archiving Recovery Open Sourced - metapackage
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ It is efficient and relatively easy to use, while offering many advanced
+ storage management features that make it easy to find and recover lost or
+ damaged files. Due to its modular design, Bareos is scalable from small
+ single computer systems to networks of hundreds of machines.
+ .
+ This metapackage installs the entire suite of Bareos applications: job
+ scheduling, storage control, node connector, and administrative console.
+
+Package: bareos-barri-cli
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 671
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-barri-cli_26.0.0-trixie_arm64.deb
+Size: 235140
+SHA256: 019daf5022672dfd75cf2a87b14bcf13bd8ea7cf9eeb1fc7213482a252ba02b1
+SHA1: 9b61e5d1a7a5fea2a27cb7091484c24db5192641
+MD5sum: 4fd3f8c8307865373f6461c4619dcf54
+Description: Backup Archiving Recovery Open Sourced - Bareos Recovery Imager (Barri) command line tool
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Bareos Recovery Imager (Barri) command line tool (barri-cli)
+
+Package: bareos-bconsole
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 815
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libreadline8t64 (>= 6.0), libstdc++6 (>= 14)
+Conflicts: bacula-console
+Replaces: bacula-console
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-bconsole_26.0.0-trixie_arm64.deb
+Size: 163304
+SHA256: 2d17cb03fed695330581577583baa1493977153063c2591f95b22f433be5193a
+SHA1: ebdfdd65b60f150da74a79ee8d19ab5740999c1f
+MD5sum: 197a0fcff4ced9519bcb883ea271fd59
+Description: Backup Archiving Recovery Open Sourced - text console
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The management console allows the administrator or user to
+ communicate with the Bareos Director.
+ .
+ This package provides the text-interface version of the console.
+
+Package: bareos-client
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 154
+Depends: bareos-bconsole (>= 26.0.0-trixie), bareos-filedaemon (>= 26.0.0-trixie)
+Suggests: bareos-traymonitor
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-client_26.0.0-trixie_arm64.deb
+Size: 63748
+SHA256: 3edd57ad2183f4ad700aa8dd63ab5989af6d12f8439854e07f0bb6cb336a1f51
+SHA1: b97a450e870ba9b15db57b67c2411e8d054c5d19
+MD5sum: 1b6e842d03ad31c56387408ae9f3d797
+Description: Backup Archiving Recovery Open Sourced - client metapackage
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The package is a metapackage for client installations (file daemon and
+ console).
+
+Package: bareos-common
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 3810
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser, coreutils, findutils, grep, gawk, libc-bin, passwd, openssl, sed, libcap2-bin
+Depends: libacl1 (>= 2.2.23), libc6 (>= 2.38), libcap2 (>= 1:2.10), libgcc-s1 (>= 4.5), libjansson4 (>= 2.14), liblzo2-2 (>= 2.02), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libtirpc3t64 (>= 1.0.2), zlib1g (>= 1:1.2.0)
+Conflicts: bacula-common, bacula-director-common
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-common_26.0.0-trixie_arm64.deb
+Size: 937792
+SHA256: ef83e7e870108886d4b06adc76b46cab3c5594a2802146c15fdf4e7b505718cb
+SHA1: 71f1a7f910635ec8dab9138b745a609e8a9a3710
+MD5sum: 8f7eea6e3f4e921f2dae67727da8044d
+Description: Backup Archiving Recovery Open Sourced - common files
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides files that are useful for other Bareos packages.
+
+Package: bareos-contrib-director-python-plugins
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 165
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-director-python3-plugin (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-contrib-director-python-plugins_26.0.0-trixie_arm64.deb
+Size: 66016
+SHA256: 867117e3855fbcc81f26f8840581fff3f580cf5b9852ed74bd192189a46f7fbd
+SHA1: a512c3fef57a339b6926b95c71f0d2d050c415b1
+MD5sum: 62f65577ab2122268d14e1b51cecf485
+Description: Backup Archiving Recovery Open Sourced - contributed Director plugins
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides additional Bareos Director Python plugins, not part of the Bareos project.
+
+Package: bareos-contrib-filedaemon-python-plugins
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 320
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-filedaemon-python3-plugin (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-contrib-filedaemon-python-plugins_26.0.0-trixie_arm64.deb
+Size: 85688
+SHA256: b71c48b23e0bd9eae93fbc9067dd05f306321ffa7385290a8adf7ae57e695979
+SHA1: 09b021743fefe857d96c9169031fc1f1dadeab0d
+MD5sum: d07ce1cd43cb87b653f9f3c84940e5f2
+Description: Backup Archiving Recovery Open Sourced - contributed File Daemon plugins
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides additional File Daemon Python plugins, not part of the Bareos project.
+
+Package: bareos-contrib-tools
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 237
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: python3-bareos, bareos-filedaemon
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-contrib-tools_26.0.0-trixie_arm64.deb
+Size: 79948
+SHA256: df43dfd7a611c62c5eb10b9329891eb4039d1209b40e2c94ed354fb7d10cb908
+SHA1: df4469fe5af7443fea892cc92ae52c9a7405f576
+MD5sum: 78c8daa90cd79382b0261240e9f9c195
+Description: Backup Archiving Recovery Open Sourced - contributed tools
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides some additional tools, not part of the Bareos project.
+
+Package: bareos-database-common
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 522
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-database-postgresql (= 26.0.0-trixie), dbconfig-common, lsb-base (>= 3.2-13), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpq5 (>= 9.0~), libstdc++6 (>= 13)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-database-common_26.0.0-trixie_arm64.deb
+Size: 154900
+SHA256: 03bac3b7ee45063dadc39de15981a59434a078d139140ebb90750e457c0672d9
+SHA1: 9ba7cf57dd3201c997efdb8cc401bf7af963bf29
+MD5sum: 167b119435594136b34acfa309ef7114
+Description: Backup Archiving Recovery Open Sourced - common catalog files
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides generic abstraction libs and files to connect the Bareos
+ Director daemon to a database.
+
+Package: bareos-database-postgresql
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 319
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: dbconfig-pgsql | dbconfig-no-thanks, lsb-base (>= 3.2-13), postgresql-client
+Suggests: postgresql
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-database-postgresql_26.0.0-trixie_arm64.deb
+Size: 74068
+SHA256: b5b70b95680161c1f2dea69a270c4e77f647439b739081cc1e761b8c0f9a9234
+SHA1: 5ff4099d9e9e0cf3f1314bc2c2ed4f84be1098ce
+MD5sum: b52fcba3300e9bcab767480946e93ad7
+Description: Backup Archiving Recovery Open Sourced - PostgreSQL backend
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the functionality to connect the Bareos Director
+ daemon to a PostgreSQL database.
+
+Package: bareos-database-tools
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 1075
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-database-common (= 26.0.0-trixie), lsb-base (>= 3.2-13), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Conflicts: bacula-sd-mysql, bacula-sd-pgsql, bacula-sd-sqlite3
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-database-tools_26.0.0-trixie_arm64.deb
+Size: 279404
+SHA256: 6eab5ea9a76a93dd0f9fb913e87c523518573e4912baf7c06af8a09a469f3388
+SHA1: 37eaf70471dc797aa6278f115333582d03000b24
+MD5sum: 8c2316fe3eddd14801321e22e4e5993a
+Description: Backup Archiving Recovery Open Sourced - database tools
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides tools that requires access to the Bareos database.
+
+Package: bareos-director
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 1806
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser
+Depends: bareos-common (= 26.0.0-trixie), bareos-database-common (= 26.0.0-trixie), bareos-database-tools, lsb-base (>= 3.2-13), lsof, bsd-mailx | mailx, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Recommends: logrotate
+Conflicts: bacula-director
+Replaces: bacula-director
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-director_26.0.0-trixie_arm64.deb
+Size: 577760
+SHA256: c5fc1d67c890f93f5ed8d9b58b384b5487078cb755d080d1061cb61cae8e393d
+SHA1: a2930447f462bca2c4ded056dcec0bdc27149cf7
+MD5sum: bd31f4bbff7423f195a8ed252c831fd8
+Description: Backup Archiving Recovery Open Sourced - director daemon
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The Bareos Director service supervises all the backup, restore, verify and
+ archive operations. It can run as a daemon or as a foreground service which
+ administrators can use to schedule backups and recover files.
+ .
+ This package contains the Bareos Director daemon.
+
+Package: bareos-director-python-plugins-common
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 168
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-director-python-plugins-common_26.0.0-trixie_arm64.deb
+Size: 65912
+SHA256: 375de72af5ac81c553a9a41b56f8ea8dbcf46cf2d6435777a120c2c2d63fd4d7
+SHA1: b3abee7f882ed77ddfd28029588b88ea8a80d444
+MD5sum: 917b2e7e303475b2b9708c3095a47e02
+Description: Backup Archiving Recovery Open Sourced - director Python plugin common files
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides common files for both Python director plugins.
+
+Package: bareos-director-python3-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 354
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-director (= 26.0.0-trixie), bareos-director-python-plugins-common (= 26.0.0-trixie), libc6 (>= 2.34), libgcc-s1 (>= 4.5), libpython3.13 (>= 3.13.0~rc3), libstdc++6 (>= 13)
+Conflicts: bareos-director-python-plugin
+Replaces: bareos-director-python-plugin
+Provides: bareos-director-python-plugin (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-director-python3-plugin_26.0.0-trixie_arm64.deb
+Size: 127940
+SHA256: 1408f7bd50589972ec957f48e523bc6c501274a08f08549af21fac0748119907
+SHA1: e3b0aabc93c9cd906a16e2a5464640ff5986d3da
+MD5sum: f198519e12feca1ef17eb5451cbbe138
+Description: Backup Archiving Recovery Open Sourced - director Python plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Python plugin for the director.
+
+Package: bareos-filedaemon
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 836
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser
+Depends: bareos-common (= 26.0.0-trixie), lsb-base (>= 3.2-13), lsof, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libstdc++6 (>= 14)
+Conflicts: bacula-fd
+Replaces: bacula-fd, bareos-universal-client
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-filedaemon_26.0.0-trixie_arm64.deb
+Size: 266720
+SHA256: ab2996d39b576c886611434592891cefb8009c9a73cb6adf0f994232acf38dd2
+SHA1: 4d504deac77f5b30ccfb6f3e3526ef5b3000e545
+MD5sum: 6d8feab96c7caada5c837b5f09ce5520
+Description: Backup Archiving Recovery Open Sourced - file daemon
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The file daemon has to be installed on the machine to be backed up. It is
+ responsible for providing the file attributes and data when requested by
+ the Director, and also for the file system-dependent part of restoration.
+ .
+ This package contains the Bareos File daemon.
+
+Package: bareos-filedaemon-barri-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 289
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-filedaemon (= 26.0.0-trixie), bareos-filedaemon-python-plugins-common (= 26.0.0-trixie), bareos-common, libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Replaces: bareos-filedaemon-barri-python3-plugin
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-filedaemon-barri-plugin_26.0.0-trixie_arm64.deb
+Size: 104948
+SHA256: 7dd5bdb1aec2ad97c64aa9df172529fb6a425b584ee0ccbf1bd36bf6a9521a27
+SHA1: d1706780ff35a87948c25e981da5ec21614f9c48
+MD5sum: 1b001d99bc0fc1aca3fb054100e939d0
+Description: Backup Archiving Recovery Open Sourced - file daemon Windows disaster recovery Python plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Bareos Recovery Imager (Barri) plugin for the Bareos File daemon
+
+Package: bareos-filedaemon-grpc-python3-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 4220
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-filedaemon (= 26.0.0-trixie), bareos-common, libabsl20240722 (>= 20240722.0-1), libc6 (>= 2.34), libgcc-s1 (>= 4.5), libgrpc++1.51t64 (>= 1.51.1), libgrpc29t64 (>= 1.51.1), libprotobuf32t64 (>= 3.21.12), libstdc++6 (>= 14)
+Recommends: python3-dateutil
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-grpc-python3-plugin_26.0.0-trixie_arm64.deb
+Size: 572396
+SHA256: 0b5a0253cc387d5fedd21819d3c5aa0991e7675f65ce8930368064440681cd7d
+SHA1: 2478fa1cafea68f9346649880affbc2718481dd3
+MD5sum: 8bf5d7f737e4a0832a7bb35de83977d9
+Description: Backup Archiving Recovery Open Sourced - file daemon gRPC Python plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the gRPC Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-incus-python-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 211
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-filedaemon-python3-plugin (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-incus-python-plugin_26.0.0-trixie_arm64.deb
+Size: 76620
+SHA256: 983d0034bd758a425c04e734383f85b4be78278d6423e5fbc3cf1a8aeff7a371
+SHA1: 777b7c862951ea1f2dcbfe64dd014bf1f59afe61
+MD5sum: e09f274413b27c586d2974d7fe55acae
+Description: Backup Archiving Recovery Open Sourced - file daemon Incus plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Incus Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-ldap-python-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 183
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-filedaemon-python3-plugin (= 26.0.0-trixie), python3-ldap
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-ldap-python-plugin_26.0.0-trixie_arm64.deb
+Size: 68656
+SHA256: a1604f0aba2e8802cae46943835d3e980844ead61a6c6e726ace755e3adacdaf
+SHA1: 97c3632a8bb19ba3ec37c21b08d8a17b0f70348f
+MD5sum: 06ed14440ab661bdd74b94f700d3edf0
+Description: Backup Archiving Recovery Open Sourced - file daemon LDAP plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the LDAP Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-libcloud-python-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 248
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-filedaemon-python3-plugin (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-libcloud-python-plugin_26.0.0-trixie_arm64.deb
+Size: 79204
+SHA256: 7cc60bceb41801602ffab28bb410cef3a8af8aad2622995e4d76502730db1315
+SHA1: e325e724aadb0942e9810ae4ea2b2cea995b3cc0
+MD5sum: f1e03967d443144faf151400f33f3ef9
+Description: Backup Archiving Recovery Open Sourced - file daemon Apache Libcloud plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Apache Libcloud Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-mariabackup-python-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 180
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-filedaemon-python3-plugin (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-mariabackup-python-plugin_26.0.0-trixie_arm64.deb
+Size: 69104
+SHA256: 7470349c33f6420552a08582e0048de1dac07990f6c71905482728d565046ae2
+SHA1: e541f5b585444de391d259ad62ca9c7e91462d72
+MD5sum: 6e982bc41a824f81c823d6f1919cea3b
+Description: Backup Archiving Recovery Open Sourced - file daemon Mariabackup plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Mariabackup Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-percona-xtrabackup-python-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 181
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-filedaemon-python3-plugin (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-percona-xtrabackup-python-plugin_26.0.0-trixie_arm64.deb
+Size: 69168
+SHA256: 25169290e1abf8c8379a08e3bc9f7b3819ad830a066e7a690802dab7aa4a6d32
+SHA1: 2d40af0f6b7615130f9963664341bbe9448cbbde
+MD5sum: 6718f0dece156c525f44d4d86d0c786d
+Description: Backup Archiving Recovery Open Sourced - file daemon Percona XtraBackup plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Percona XtraBackup Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-postgresql-python-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 229
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-filedaemon-python3-plugin (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-postgresql-python-plugin_26.0.0-trixie_arm64.deb
+Size: 77828
+SHA256: 4c098e64933973996b58e6f989e50c97a72fabf8db5852b13bc9e845a6bb125a
+SHA1: 595dfe8b998a7d1df90dd6c486124018ce5d0a70
+MD5sum: 20017a0040b97d2fd9bb3c709bff0430
+Description: Backup Archiving Recovery Open Sourced - file daemon PostgreSQL plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the PostgreSQL Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-proxmox-python-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 176
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-filedaemon-python3-plugin (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-proxmox-python-plugin_26.0.0-trixie_arm64.deb
+Size: 68396
+SHA256: 3f949fd8aa27dfe3fa16b8e70202ec5ec9460c5d625dca5f8a6742c8f33ae5ac
+SHA1: 3e4ae9e4cb4cb8f101996bd0553c17e46cf0cab7
+MD5sum: 42dd2f744c723ab2db9d658a4cf59682
+Description: Backup Archiving Recovery Open Sourced - file daemon Proxmox plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Proxmox Python plugin for the filedaemon.
+
+Package: bareos-filedaemon-proxmox-qmp-python-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 275
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-filedaemon-python3-plugin (= 26.0.0-trixie), python3-libnbd, python3-qemu-qmp
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-proxmox-qmp-python-plugin_26.0.0-trixie_arm64.deb
+Size: 86496
+SHA256: 58d78d9753ac20acedfc06ceb919e35f6188f54bd5588518ce0dec524c8a647e
+SHA1: 6683fee092798e45819e40a8ed154b1c050b7898
+MD5sum: acf0459194fd77103e96ea5fba220e64
+Description: Backup Archiving Recovery Open Sourced - file daemon Proxmox QMP plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Proxmox QMP Python plugin for the filedaemon.
+ It requires python3-qemu-qmp from Debian 13 backports.
+
+Package: bareos-filedaemon-python-plugins-common
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 205
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-python-plugins-common_26.0.0-trixie_arm64.deb
+Size: 72064
+SHA256: 4cffe353e9bf43c073034db6fa28476739ae5a621ba8c62ce7a8d2bb83e8fd5d
+SHA1: 75f4368defa896543383a75005e190289fc7c261
+MD5sum: 40bf8b08fd8fb857ed44d845b71ae45e
+Description: Backup Archiving Recovery Open Sourced - file daemon Python plugin common files
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides common files for Python filedaemon plugins.
+
+Package: bareos-filedaemon-python3-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 364
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-filedaemon (= 26.0.0-trixie), bareos-filedaemon-python-plugins-common (= 26.0.0-trixie), bareos-common, libc6 (>= 2.17), libgcc-s1 (>= 3.0), libpython3.13 (>= 3.13.0~rc3), libstdc++6 (>= 13)
+Recommends: python3-dateutil
+Conflicts: bareos-filedaemon-python-plugin (<< 20.0.0)
+Replaces: bareos-filedaemon-python-plugin
+Provides: bareos-filedaemon-python-plugin (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-filedaemon-python3-plugin_26.0.0-trixie_arm64.deb
+Size: 96740
+SHA256: 9b132d4a2cd1b16dd46f188280f4ca8514175608230f27df36e2a0049fa6cb66
+SHA1: f2df86ba5452039d67d84f1617ada3a97014a4ff
+MD5sum: 37aafe1a0ba3233c9bcd8b0f0345679a
+Description: Backup Archiving Recovery Open Sourced - file daemon Python plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Python plugin for the filedaemon.
+
+Package: bareos-storage
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 659
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser
+Depends: bareos-common (= 26.0.0-trixie), lsb-base (>= 3.2-13), lsof, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Recommends: bareos-tools
+Conflicts: bacula-sd
+Breaks: bareos-storage-tape (<< 14.2.6~)
+Replaces: bacula-sd
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage_26.0.0-trixie_arm64.deb
+Size: 211408
+SHA256: f3afddbfb8dc6acc7457a0884303a3e1371302810ae93918aea92ea81c0d2ffd
+SHA1: fb9fb905bfd510c5bc3d5f1a69e9fb74e2e7c945
+MD5sum: 772bbc0dd3e16ea6868e13e7e9ecf62d
+Description: Backup Archiving Recovery Open Sourced - storage daemon
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The storage daemon performs the storage and recovery of the file
+ attributes and data to the physical media; in other words, it is
+ responsible for reading and writing the backups.
+ .
+ It runs on the machine which has access to the backup device(s) - usually
+ a tape drive, but alternatively other storage media, such as files.
+
+Package: bareos-storage-dedupable
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 360
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-storage (= 26.0.0-trixie), lsb-base (>= 3.2-13), libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage-dedupable_26.0.0-trixie_arm64.deb
+Size: 115648
+SHA256: 69d287c94731be33b4fbd41e962cd05842b2d9bedb51695b57c02f8af2962502
+SHA1: 2a5ba827af6e50d79925d287d63191644edd330a
+MD5sum: 886735ffbf3ab501b24655c4a278c5a4
+Description: Backup Archiving Recovery Open Sourced - storage daemon DEDUPABLE backend
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package contains the Storage backend for DEDUPABLE files.
+ This package is only required, when a resource "Archive Device = dedup"
+ should be used by the Bareos Storage Daemon.
+
+Package: bareos-storage-dplcompat
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 496
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-storage (= 26.0.0-trixie), bareos-common, libc6 (>= 2.38), libgcc-s1 (>= 4.5), libstdc++6 (>= 11)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage-dplcompat_26.0.0-trixie_arm64.deb
+Size: 158576
+SHA256: e37f335a03675c775543a9ccb3a2b19801375f591d7fb03586e014ceedd778a9
+SHA1: 80c86352066177033f7cd534f77c12e72a1833fa
+MD5sum: 4640a84ae9591098f621a54b9ed1e415
+Description: Backup Archiving Recovery Open Sourced - storage daemon droplet compatible backend
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the dplcompat backend for the storage daemon.
+
+Package: bareos-storage-fifo
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 231
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-storage (= 26.0.0-trixie), lsb-base (>= 3.2-13), libc6 (>= 2.17), libgcc-s1 (>= 3.0), libstdc++6 (>= 11)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage-fifo_26.0.0-trixie_arm64.deb
+Size: 73236
+SHA256: b3fc4a1f64762de006f9684ebe925cf627f1cd131f939a731875de38b5abe852
+SHA1: 126a6c88aaf22e54aed7a36061d07f0b4c0ee1a6
+MD5sum: 747a4d153ba43bf0b67f3642eb7660f4
+Description: Backup Archiving Recovery Open Sourced - storage daemon FIFO backend
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package contains the Storage backend for FIFO files.
+ This package is only required, when a resource "Archive Device = fifo"
+ should be used by the Bareos Storage Daemon.
+
+Package: bareos-storage-python-plugins-common
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 166
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-storage-python-plugins-common_26.0.0-trixie_arm64.deb
+Size: 65744
+SHA256: 95afca29aff2deb585073ffe97245ef405298a462eb114a74d27e4396fb5e20b
+SHA1: 449121d882b8b3bc4c9f89e22b3962087ed02359
+MD5sum: 90c215e2e7cc32acaefab2cddfe340a8
+Description: Backup Archiving Recovery Open Sourced - storage daemon Python plugin common files
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides common files for Python storagedaemon plugins.
+
+Package: bareos-storage-python3-plugin
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 354
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), bareos-storage (= 26.0.0-trixie), bareos-storage-python-plugins-common (= 26.0.0-trixie), libc6 (>= 2.34), libgcc-s1 (>= 4.5), libpython3.13 (>= 3.13.0~rc3), libstdc++6 (>= 13)
+Conflicts: bareos-storage-python-plugin
+Replaces: bareos-storage-python-plugin
+Provides: bareos-storage-python-plugin (= 26.0.0-trixie)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: python
+Filename: pool/main/b/bareos/bareos-storage-python3-plugin_26.0.0-trixie_arm64.deb
+Size: 127928
+SHA256: 3f5585a8705bfa4a0061e52e57fa1fc916e2f624d8a4f78a9648ee34b71438ca
+SHA1: aa048ff08ae3183160141a410f8c98f201fe198e
+MD5sum: 580f3e28b968f46a9434458754e90cf4
+Description: Backup Archiving Recovery Open Sourced - storage daemon Python plugin
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the Python plugin for the storage daemon.
+
+Package: bareos-storage-tape
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 1172
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser
+Depends: bareos-common (= 26.0.0-trixie), bareos-storage (= 26.0.0-trixie), lsb-base (>= 3.2-13), mtx, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Recommends: mt-st
+Suggests: scsitools, sg3-utils
+Breaks: bareos-storage (<< 14.2.6~)
+Replaces: bareos-storage (<< 14.2.6~)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage-tape_26.0.0-trixie_arm64.deb
+Size: 271988
+SHA256: a0c87c4d61d72cd511df0d239ce3997de1a2f5e4b403d50d22f06426357bb464
+SHA1: b7742ad564f02d0787e325e9e6ea51a8feacf25a
+MD5sum: 470a7084ca0fad43901d411b6711ee14
+Description: Backup Archiving Recovery Open Sourced - storage daemon tape support
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The storage daemon performs the storage and recovery of the file
+ attributes and data to the physical media; in other words, it is
+ responsible for reading and writing the backups.
+ .
+ It runs on the machine which has access to the backup device(s) - usually
+ a tape drive, but alternatively other storage media, such as files.
+ .
+ This adds the tape specific support files for the storage daemon.
+
+Package: bareos-tools
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 3738
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 26.0.0-trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Conflicts: bacula-sd, bacula-sd-mysql, bacula-sd-pgsql, bacula-sd-sqlite3
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-tools_26.0.0-trixie_arm64.deb
+Size: 580872
+SHA256: bd7461f6b35213013299e3ce662e483f0ea8a30ca729ee559a5a571b865f9460
+SHA1: 3e58d160960205164a7c3f47840e56bf783f12cf
+MD5sum: 68726152b8e953d5401194be0027de44
+Description: Backup Archiving Recovery Open Sourced - common tools
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides some additional tools, mostly to work directly with
+ Bareos storage volumes.
+
+Package: bareos-traymonitor
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 697
+Depends: bareos-common (= 26.0.0-trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14)
+Suggests: kde | gnome-desktop-environment
+Conflicts: bacula-traymonitor
+Replaces: bacula-traymonitor
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-traymonitor_26.0.0-trixie_arm64.deb
+Size: 221228
+SHA256: 98d221405ecc150c48892b1eac0d4b382deefbbed0b4cadccc2e3d260aaa54c4
+SHA1: 66452fb5587e46ec79707016950263fb0bf3bdbe
+MD5sum: 3784fe6ac82fb51bb92029e5f9419a19
+Description: Backup Archiving Recovery Open Sourced - tray monitor
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides a tray monitor for the Bareos backup system. It is
+ FreeDesktop-compatible, which means it will work under both KDE and
+ GNOME.
+ .
+ The monitor constantly displays the status of Bareos.
+
 Package: bareos-webui
 Source: bareos
 Version: 26.0.0-trixie
@@ -54,6 +918,29 @@ SHA1: 1a9cfead1adb68a372d5bdc6c583ad01094d0214
 MD5sum: 8d5500f75d6abce5b455e8495f0f687f
 Description: Backup Archiving Recovery Open Sourced - PHP webui
  This package contains the Bareos WebUI.
+
+Package: bareos-webui-proxy
+Source: bareos
+Version: 26.0.0-trixie
+Architecture: arm64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 747
+Depends: bareos-common (= 26.0.0-trixie), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-webui-proxy_26.0.0-trixie_arm64.deb
+Size: 250392
+SHA256: 4f17cfbd94242b02381a369522c62f686ae711a1cb6f9e330862bdcd8281bbb0
+SHA1: 75748cdad559c9f6db59f147705ca40642a61e4d
+MD5sum: d3a396ef59f3e348d380035b65a4d198
+Description: Backup Archiving Recovery Open Sourced - WebUI WebSocket proxy
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides bareos-webui-proxy, a C++ daemon that proxies
+ WebSocket connections between the Bareos WebUI and the Bareos Director
+ using the CRAM-MD5 authentication protocol.
 
 Package: bareos-webui-vue
 Source: bareos

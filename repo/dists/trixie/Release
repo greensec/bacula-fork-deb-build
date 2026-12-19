@@ -1,5 +1,5 @@
 Codename: trixie
-Date: Sat, 19 Dec 2026 00:22:12 UTC
+Date: Sat, 19 Dec 2026 00:23:18 UTC
 Architectures: amd64 arm64
 Components: main
 Description: greensec/bacula-fork-deb-build
@@ -7,20 +7,20 @@ MD5Sum:
  5239efbb84fd7061ce4a6d16cdde48cc 41737 main/binary-amd64/Packages
  6abbf3b3d177493e537a6dbd02f50702 8105 main/binary-amd64/Packages.gz
  c8a7ecec259dd151e51787e177ff1422 80 main/binary-amd64/Release
- 0e99c38d296bc318f964b62a1ed41504 2895 main/binary-arm64/Packages
- 5a6990eeb13a385911cd6ff5f977a2e2 1028 main/binary-arm64/Packages.gz
+ b9c0f8ba9d7541797705f9fa003b2c29 41736 main/binary-arm64/Packages
+ 8acc4ae2eacbcde7cc39a0beb6597077 8120 main/binary-arm64/Packages.gz
  dd785320eacc9760d45287a982aedaa2 80 main/binary-arm64/Release
 SHA1:
  e3dc8e1427f4cb2fe887ad8784c2749da86c7c5c 41737 main/binary-amd64/Packages
  6984bed0f60088ce6ffa515eb5a73e8b37daa30f 8105 main/binary-amd64/Packages.gz
  6ecbe32ac4e26453096e4d1b31561813d8ef7052 80 main/binary-amd64/Release
- 047ae2ee52219611a2c19eed032b3a0e96209184 2895 main/binary-arm64/Packages
- a49669ec78a6c5990aab5b87e20aa70677b44f2c 1028 main/binary-arm64/Packages.gz
+ f4228b314fd01e4909e8720169c6bdd801f415f0 41736 main/binary-arm64/Packages
+ 538f091c168291bcb3e9f21e4bdde56e28c01fd3 8120 main/binary-arm64/Packages.gz
  bb968a24519d5a7a32c087ca673d30558f83ec97 80 main/binary-arm64/Release
 SHA256:
  5cab5034063f4349089bc2ad3a1d8612b3de432e9363a017809f2de33ec4e216 41737 main/binary-amd64/Packages
  d19e3df8448831c88b0e8f4a278cc12fd34af3799fd273f776d780fb1d32a381 8105 main/binary-amd64/Packages.gz
  084ef64666deb6f4717d923bb0fb38510ac8b1d20eb1446fe10b003809be8b75 80 main/binary-amd64/Release
- ee4ecdaa53374b7a89bb1a1b757afc768fbc8ddecd5b9a375fe8adf818bc521e 2895 main/binary-arm64/Packages
- beb94d202af409c92be5f05a6cf290d6277b1bcffb03cfbdd0add5705f74c1f4 1028 main/binary-arm64/Packages.gz
+ 066df029b1056fa3ba49aa87adbfdcc1b7246ebae2fc0d20e8d386d839141d82 41736 main/binary-arm64/Packages
+ b65c1e8b668b470cc18f217a79d9aac784ec6d933b117e7c3bde2970f1fcd20f 8120 main/binary-arm64/Packages.gz
  2fcfdccdf0714452b84f43ce57726101771352df8b734d7cd868dce8b5a3a091 80 main/binary-arm64/Release
