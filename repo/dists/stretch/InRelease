@@ -2,7 +2,7 @@
 Hash: SHA512
 
 Codename: stretch
-Date: Sat, 19 Dec 2026 00:24:04 UTC
+Date: Sat, 19 Dec 2026 00:24:49 UTC
 Architectures: amd64
 Components: main
 Description: greensec/bacula-fork-deb-build
@@ -20,17 +20,17 @@ SHA256:
  084ef64666deb6f4717d923bb0fb38510ac8b1d20eb1446fe10b003809be8b75 80 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE2ULbBj4dMU0J5fOKN2B/7oh8UgYFAmslzqQACgkQN2B/7oh8
-UgZNJA//WBgFw2syxZrMKDjNcO23yO48yU0xWiCTbwdMgWYjv8cGLwaVq7s0/40U
-MztqauYxQkvzEyZ1TFzmBmEVHD9bRjakG6Byhg4n3/pBDx7mGTsQQ14ymsRb7D+a
-W0QQq6Gmm/6OqjyVTEiH8gH6nN3buHvHg/Rj3LpVZUaDk3HwDFjFb172ik7ebwis
-3S0A8TId2l+1PYSZ+t/TMCgyi5Gv+7h6AiSwyvdldf34hnvtDXcL2hBJt+JWhfFy
-f9coJT24llCdcE+VNTb9kNqcsa5TeLk+iJlPimLqc0ttsPOxYQf0DCVsUWJVuFnH
-80ovYcR9SzojTOkezslsQNLuhCQI6YvVGdE0YAnWEXL5EvmKwQ5aKXekpsU/FHQv
-5fcrw/1Pz5vM8kkVBvD7h52Rq8YWdq+Cc1bnJBXw+yivxQej8aq2Ll6fJioHSYYD
-QXmb0C/qZgGrzGb112/C/ukSbLZJHQqukdQP5i21sJikT3vZ1vMvxwyl/PMay5dI
-Q+io1uJEfW5h1pqWSArvPHxzVp2M1Vx8FmEbD+3eG0BgLA7vjc/8U5DOsjlMvCSk
-U1MZUcgnH9/hXEvEBRg7Us7qauG6cERrA3IetoRDXgXYp1jv5EfGeazGo4MHSSb+
-9ADhyoVd2BHPIEuteAoeENB2DlDXJFLTGnPG2naCciPQbL1odXw=
-=sZhK
+iQIzBAEBCgAdFiEE2ULbBj4dMU0J5fOKN2B/7oh8UgYFAmslztEACgkQN2B/7oh8
+UgZrCA//SN1irHl/V5iKHQU/xMeqmA94imJuMD3WoXercEbDfe1fSHaD3WKakySP
+hG2IWn3egnSEZ1xhAIt1k5AIW4LDRvU6kJEUfdQmyC9+31zf5ma47G8KCZaOGKTF
+kMRQYG0f8eri2cG5E32Asq+rsNkrkDPziGndxp+IOpr+PvIgUvv3HJLFD0w9iDBO
+uJ0CHNskQkxU+pBbzlMAiZZ3GxqTN2womAOxFGVokmIlKoEsA15MQpqgCxMnd09R
+4iBwN2oDJZqzXfgs07UEEs2gWa2fbu9GTX0cdtkAivxUR+F9+WNqvx+4Lxl8iNdp
+MuZaio5f/IqxESkGvh74FiaUHGKzSgTca2eJ3aHIIkmVKnTnqwv8NhL5foj2w137
+Vmb0qMCr3gv4TlzO1fZiKr4xUF0q4zzIKXZhLyheEqOoppnDNZKi0bv4uYMaWdNn
+kh4HRvm312pbpqawSxH1BI7JfftuuTMyPQZ2Q7d2/l8+7QL7Qc9ODK9bD6yQx1Dp
+nhGAxza0noniilWirZZQwd/x0DV6lqvAm9xxj14PolPyu08QAtTQ5zZ1pL0eTEnN
+jqUXcwagyNoW6HciUG6/lUwx+bzmXGsVoJ0MZQqOk3Km89dGTAkFLvj8/LL9DWKL
+u8ESSw3IYsbdERUlFZKXeozrUtxFpAogtpxXV1p1zJ+IUGh6q0E=
+=Z+xL
 -----END PGP SIGNATURE-----

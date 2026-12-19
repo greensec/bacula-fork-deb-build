@@ -1,0 +1,18 @@
+Package: bareos-webui
+Source: bareos
+Version: 23.1.10-bookworm
+Architecture: all
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 23142
+Depends: apache2 | httpd, php-fpm (>= 7.3), php-date, php-intl, php-json, php-curl
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-webui_23.1.10-bookworm_all.deb
+Size: 4119568
+SHA256: 80f9e5a0e439db0fd46567bad6ae59ac53e7681a40f008ee97fe9b3ce1ff85f7
+SHA1: 4d0f39a0af0b5e0caaa2e592b511440ce279c0c6
+MD5sum: cb901fdfe67a306970d4b77e3fc066ba
+Description: Backup Archiving Recovery Open Sourced - webui
+ This package contains the Bareos WebUI.
+
