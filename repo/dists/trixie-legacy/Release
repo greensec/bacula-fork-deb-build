@@ -1,5 +1,5 @@
 Codename: trixie-legacy
-Date: Sat, 19 Dec 2026 00:26:18 UTC
+Date: Sat, 19 Dec 2026 00:27:04 UTC
 Architectures: amd64 arm64
 Components: main
 Description: greensec/bacula-fork-deb-build
@@ -7,20 +7,20 @@ MD5Sum:
  b58775089011981ebd61aa6d054eca68 32624 main/binary-amd64/Packages
  83420702b34584eb4531e7793e8cc7f3 6419 main/binary-amd64/Packages.gz
  c8a7ecec259dd151e51787e177ff1422 80 main/binary-amd64/Release
- 2e6bd617fd2e619f3d658c10db6843e1 648 main/binary-arm64/Packages
- 6d7778023db89fd905a77ba0f1f1be35 460 main/binary-arm64/Packages.gz
+ 0db9824d2502cc28adf09d01cd220d04 32626 main/binary-arm64/Packages
+ a61b08fa36131b84516ef45db99707d2 6428 main/binary-arm64/Packages.gz
  dd785320eacc9760d45287a982aedaa2 80 main/binary-arm64/Release
 SHA1:
  a8dc0fc557fc67d1cb9f9eeb23c9d057b391127e 32624 main/binary-amd64/Packages
  f641946f5888a77c608e5f89edf893fa97e3e271 6419 main/binary-amd64/Packages.gz
  6ecbe32ac4e26453096e4d1b31561813d8ef7052 80 main/binary-amd64/Release
- 39cdf0b00feecd52ec8adfdce2f8bb1d59223653 648 main/binary-arm64/Packages
- 2857f1d3b80e56d48707e8c285d59c3caebc4d68 460 main/binary-arm64/Packages.gz
+ d3c718f5429722540d7b75453f779841b45bb841 32626 main/binary-arm64/Packages
+ 934e51071f93909880bb69f57d543d50617c9153 6428 main/binary-arm64/Packages.gz
  bb968a24519d5a7a32c087ca673d30558f83ec97 80 main/binary-arm64/Release
 SHA256:
  8000bf5cd546f5b18c2933eddb1e71484a56def13964f5f8a4112f08193bb41e 32624 main/binary-amd64/Packages
  dbd39a3282fa12cf47b6192cd150d30e52cda20e5c65f1e7787831c3201a8a34 6419 main/binary-amd64/Packages.gz
  084ef64666deb6f4717d923bb0fb38510ac8b1d20eb1446fe10b003809be8b75 80 main/binary-amd64/Release
- 2ddee17070647186549c9b96cb98abce73bddaed8268993c57dcc4f8f0f86ba3 648 main/binary-arm64/Packages
- 70b909dab922d208c56c9d8a85f847cdfd190ba0656835c57edd3acd74de9815 460 main/binary-arm64/Packages.gz
+ 14f26cc38ffd58512b18d99bc00fe64f9af6e903e090e609a1e928ef654337f1 32626 main/binary-arm64/Packages
+ 06992acb47e91b329be8bc33d37e1e39f3d3f41c32982520227bff7310dd5998 6428 main/binary-arm64/Packages.gz
  2fcfdccdf0714452b84f43ce57726101771352df8b734d7cd868dce8b5a3a091 80 main/binary-arm64/Release
