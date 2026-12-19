@@ -1,0 +1,18 @@
+Package: bareos-webui
+Source: bareos
+Version: 23.1.10-buster
+Architecture: all
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 23142
+Depends: apache2 | httpd, php-fpm (>= 7.3), php-date, php-intl, php-json, php-curl
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-webui_23.1.10-buster_all.deb
+Size: 4119572
+SHA256: 90490c857b4f4f34d22a78dcec34c9c1e131e3a2da696f73a01600e8a6be79ee
+SHA1: 728b8fdfc0473b294ecaf3e284dfa2ccb01dc99c
+MD5sum: 2bfac1dab74e2b97e6ae030d333052c7
+Description: Backup Archiving Recovery Open Sourced - webui
+ This package contains the Bareos WebUI.
+

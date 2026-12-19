@@ -2,44 +2,44 @@
 Hash: SHA512
 
 Codename: buster
-Date: Sat, 19 Dec 2026 00:23:17 UTC
+Date: Sat, 19 Dec 2026 00:24:04 UTC
 Architectures: amd64 arm64
 Components: main
 Description: greensec/bacula-fork-deb-build
 MD5Sum:
- d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
- 7029066c27ac6f5ef18d660d5741979a 20 main/binary-amd64/Packages.gz
+ b9d5347434f3526b867d1f7a2cbbfe18 19538 main/binary-amd64/Packages
+ cb53725654516c1d7a618be21c451874 4496 main/binary-amd64/Packages.gz
  c8a7ecec259dd151e51787e177ff1422 80 main/binary-amd64/Release
- d41d8cd98f00b204e9800998ecf8427e 0 main/binary-arm64/Packages
- 7029066c27ac6f5ef18d660d5741979a 20 main/binary-arm64/Packages.gz
+ e6c1fc4dcd50582c7bc3e07b62e8cd36 648 main/binary-arm64/Packages
+ 81e90e502ebf205a1cde6e59918267cf 459 main/binary-arm64/Packages.gz
  dd785320eacc9760d45287a982aedaa2 80 main/binary-arm64/Release
 SHA1:
- da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
- 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-amd64/Packages.gz
+ 1a9a95a421df17ee5c561de30425d59ed4c4314a 19538 main/binary-amd64/Packages
+ ec94b034907e2706b4929d2cab92a0edabacd16d 4496 main/binary-amd64/Packages.gz
  6ecbe32ac4e26453096e4d1b31561813d8ef7052 80 main/binary-amd64/Release
- da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-arm64/Packages
- 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-arm64/Packages.gz
+ a87f60d99340a7915e44d6703bed0adf6b327692 648 main/binary-arm64/Packages
+ 93e44a40e3a9ea2296701fcd731195ddf23c192b 459 main/binary-arm64/Packages.gz
  bb968a24519d5a7a32c087ca673d30558f83ec97 80 main/binary-arm64/Release
 SHA256:
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
- 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-amd64/Packages.gz
+ d9e9b77abb9eda5190b372852a602f36a5099ac8efec3262e4c496b3bc314c11 19538 main/binary-amd64/Packages
+ 244330bb27ef28ca46dd0d2e70192a99e715b2feb692b04bf90abe8ee29a6f33 4496 main/binary-amd64/Packages.gz
  084ef64666deb6f4717d923bb0fb38510ac8b1d20eb1446fe10b003809be8b75 80 main/binary-amd64/Release
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-arm64/Packages
- 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-arm64/Packages.gz
+ 69fa3d5f187b73123e6a64194bc7164f792e477e0461bfcc1f716811cbc68f7f 648 main/binary-arm64/Packages
+ a209fe1b51fb3ffba7776b063fcfca62e502458f651a3e5c113ee6594a28842a 459 main/binary-arm64/Packages.gz
  2fcfdccdf0714452b84f43ce57726101771352df8b734d7cd868dce8b5a3a091 80 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE2ULbBj4dMU0J5fOKN2B/7oh8UgYFAmslznUACgkQN2B/7oh8
-UgZsjQ//aDqQfCpXZLEwdndUeiqRUMm5O2XDglsOBFHoxQrUPLHguPAGcFfuV5N3
-BvvwpElWVcX5F16Nh1jB224jqJ5a+YPxFx/85DSnezq89/YpT1+hSSFA+m3KApTC
-rUFwHx3sMWlPSsiGPmwAigzHzXGzV2i9eBYY150imgkshnM8SAJaIFL7XwwiL/gx
-i+IvPRw/HoGVra35ULhODIKRNVBxqnn6qpY7RzIHkC1URnuWcxiZyezLcfFW0sHd
-l2PuhE+P3P7JVkq7me2o44Gi56DaJuZ4JyDo6lvBbUilvGF/W9b97yW6VMhKFync
-7UKerUFwF3KPWk5gXJaeHG7ANcZYXGGDOWjrQX1D4h1gNGFZ7ye6/HlhczFde91u
-a4TwolkQINqvoSctV+vu7KczyQVxmDNhp2obsttjCH/sOgzkdXV4FHl47IkbgLJ8
-W5oi0t6RRVoPFNYVZh/BEgvQb0DZerU+SltTNqAHQ+45v1CYlpjaHnlzOI0ygSyE
-CJ09qWMEDkfo0pk+TyMirLNK6xVdELIfqDB4RCGzhP/xk/dUN8HNJNullO1rULxe
-0xWB7G4vR3oW1NIxnNyi5aMQ8k648fQY79xiMCx4czUqS0NOm8zGTNg1iKwHLazm
-rJBk3JKVfsTY6YdDFP4iHtflDHJ7MKiuZ9Zdmoy0SVybdyqJfAk=
-=brtR
+iQIzBAEBCgAdFiEE2ULbBj4dMU0J5fOKN2B/7oh8UgYFAmslzqQACgkQN2B/7oh8
+UgYE4g/8CVlAC6+g5sp2l3yuAqT3Wpuy0HiQxOlx8/xxlKhvvWyt/WaP/gD6lHwy
+SUeISWXqzVYjgoYw5DcmRTFcb9WEwRzvXX0vBdypnjsSZXgirpynbF0nX42U6Ycg
+hYUXnMqJH/FuAz1eoOJK4T9gsjnQzxMamO9S4y4cmwkEQDnic2LlKJ44TlvbsOMm
+SsA18e7wlAZVPvQn+v7sppwxo4iV6KKT6+sJCsiTvL+u/yMLyk+LFMw705CydpKF
+J9AO6km3H40WEN7SoKWKlpDZVzovOWmp31MwPd4Z0GCns2ce/Yo0bjZxBF92eNGL
+aZwidbWILjjFZw4IxefIRynAU/WpUSP+BMuuyG35JhtuGfiR0S3vK8ac8SZBFxPv
+ChZlIIvTAK78x1FfhMVYWCEVmN6pTOYjq3wtHT66HIQyVluEH2uKRFmr4EEP4Km/
+0M79ptQnMnXAZ29aFzpaZDfxbkZ9LuPczolzYH5QH0sLjJqomA3qEeuos702czM2
+cD67SbmWsEWX+VafSfLA9mdiC2d/UxBPJ9jzasq2bnwl/1EDsVo4nD8tNGNB0Xzq
+MfGvqgMSqwNt+IpjEzM6vhFA7uQh0LjQloOKo9EF1IeFosODelpNJtH7J9NhbHuO
+tRYTA0zL2gl0PLNLXM17FWlSU5ZjB6VjBhFhUhA0lumlpahUTug=
+=o3tk
 -----END PGP SIGNATURE-----

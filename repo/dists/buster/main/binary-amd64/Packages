@@ -1,0 +1,452 @@
+Package: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 133
+Depends: bareos-director (= 23.1.10-buster), bareos-storage (= 23.1.10-buster), bareos-client (= 23.1.10-buster)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos_23.1.10-buster_amd64.deb
+Size: 50968
+SHA256: b08d5eb1899e843becb29406a9ecd173616722f3ae49b7eb42c158a6944cef2f
+SHA1: e4cd87b8a51096925e6cb0aed7802d2363137073
+MD5sum: 9fb49d11a307f24b9b3feae1f53463d3
+Description: Backup Archiving Recovery Open Sourced - metapackage
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ It is efficient and relatively easy to use, while offering many advanced
+ storage management features that make it easy to find and recover lost or
+ damaged files. Due to its modular design, Bareos is scalable from small
+ single computer systems to networks of hundreds of machines.
+ .
+ This metapackage installs the entire suite of Bareos applications: job
+ scheduling, storage control, node connector, and administrative console.
+
+Package: bareos-bconsole
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 727
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-buster), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libjansson4 (>= 2.0.1), libreadline7 (>= 6.0), libstdc++6 (>= 5.2)
+Conflicts: bacula-console
+Replaces: bacula-console
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-bconsole_23.1.10-buster_amd64.deb
+Size: 146044
+SHA256: 6c221afb4b7851f12c35657d7befe2671e4d53782038dfd61422f1e67b531dfe
+SHA1: 438d017f25a774fd3dbf59b3916965c1ac372436
+MD5sum: f6f11a65357c39469df3f1b28f340402
+Description: Backup Archiving Recovery Open Sourced - text console
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The management console allows the administrator or user to
+ communicate with the Bareos Director.
+ .
+ This package provides the text-interface version of the console.
+
+Package: bareos-client
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 133
+Depends: bareos-bconsole (>= 23.1.10-buster), bareos-filedaemon (>= 23.1.10-buster)
+Suggests: bareos-traymonitor
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-client_23.1.10-buster_amd64.deb
+Size: 50808
+SHA256: 15c9416cf3c4ed4c7930223c469fc9e9bac7657f375c0b08326927f0110f11c9
+SHA1: 316354a363d5ec3202e272fab37e8f99ca09f8c4
+MD5sum: b612c6eb6a1c3798645cd14d3e7d2bd0
+Description: Backup Archiving Recovery Open Sourced - client metapackage
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The package is a metapackage for client installations (file daemon and
+ console).
+
+Package: bareos-common
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 3446
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser, coreutils, findutils, grep, gawk, libc-bin, passwd, openssl, sed
+Depends: libacl1 (>= 2.2.23), libc6 (>= 2.28), libgcc1 (>= 1:3.0), libjansson4 (>= 2.0.1), liblzo2-2, libssl1.1 (>= 1.1.1), libstdc++6 (>= 6), libtirpc3 (>= 1.0.2), zlib1g (>= 1:1.2.0)
+Conflicts: bacula-common, bacula-director-common
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-common_23.1.10-buster_amd64.deb
+Size: 1010484
+SHA256: 5f50fd3b7c92d819b72b9475ba84ee9ab10dad63f334cd6571866ebae295138e
+SHA1: 61f4098223a6488cb0de345d1a7ad7f7fbb00b66
+MD5sum: 542d91039b2d78bc82e1c029329c4178
+Description: Backup Archiving Recovery Open Sourced - common files
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides files that are useful for other Bareos packages.
+
+Package: bareos-contrib-tools
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 160
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: python3-bareos, bareos-filedaemon
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-contrib-tools_23.1.10-buster_amd64.deb
+Size: 56864
+SHA256: f18ef82320d82847a260e0fa5d60ff716014aa806aa990c5af65b9db104cc0cf
+SHA1: 1f2aac1df3ddab88c982ff2765bd3d51f4a918ac
+MD5sum: 9b8b6f70e3249b9b3d09be1e2bd3916d
+Description: Backup Archiving Recovery Open Sourced - contributed tools
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides some additional tools, not part of the Bareos project.
+
+Package: bareos-database-common
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 440
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-buster), bareos-database-postgresql (= 23.1.10-buster), dbconfig-common, lsb-base (>= 3.2-13), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libpq5, libstdc++6 (>= 5)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-database-common_23.1.10-buster_amd64.deb
+Size: 140648
+SHA256: 3065df8be87945de9606bdb0e8604f20864dfba82d83b0980dd100707373af26
+SHA1: 1738eec937f7c64ee65716944041ee81636f8ec8
+MD5sum: 90b49adcec913d52a381b4dc2039dd1b
+Description: Backup Archiving Recovery Open Sourced - common catalog files
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides generic abstraction libs and files to connect the Bareos
+ Director daemon to a database.
+
+Package: bareos-database-postgresql
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 288
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: dbconfig-pgsql | dbconfig-no-thanks, lsb-base (>= 3.2-13), postgresql-client
+Suggests: postgresql
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-database-postgresql_23.1.10-buster_amd64.deb
+Size: 60396
+SHA256: 52987b0f3821a54e58d389d70dd196de73985973cd0186c99bda33eabc58d81e
+SHA1: 029d490736378a622407989f3a9fa917f6f206fc
+MD5sum: 4ae4651c54110752c296aa6e7795fcc5
+Description: Backup Archiving Recovery Open Sourced - PostgreSQL backend
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the functionality to connect the Bareos Director
+ daemon to a PostgreSQL database.
+
+Package: bareos-database-tools
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 906
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-buster), bareos-database-common (= 23.1.10-buster), lsb-base (>= 3.2-13), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libjansson4 (>= 2.0.1), libssl1.1 (>= 1.1.0), libstdc++6 (>= 5.2)
+Conflicts: bacula-sd-mysql, bacula-sd-pgsql, bacula-sd-sqlite3
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-database-tools_23.1.10-buster_amd64.deb
+Size: 240772
+SHA256: 2bc9a12ed36eeeb04a78c1b172d4b2aaa1563363b4dc5d6bb6a87df01e33b183
+SHA1: 1e586910c5b1bdf16d030e4785cb416e3bc84908
+MD5sum: e8722c8f5b66cd45c85f738f79338dac
+Description: Backup Archiving Recovery Open Sourced - database tools
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides tools that requires access to the Bareos database.
+
+Package: bareos-director
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 1541
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser
+Depends: bareos-common (= 23.1.10-buster), bareos-database-common (= 23.1.10-buster), bareos-database-tools, lsb-base (>= 3.2-13), lsof, bsd-mailx | mailx, libc6 (>= 2.14), libgcc1 (>= 1:3.0), libjansson4 (>= 2.0.1), libssl1.1 (>= 1.1.0), libstdc++6 (>= 5.2)
+Recommends: logrotate
+Conflicts: bacula-director
+Replaces: bacula-director
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-director_23.1.10-buster_amd64.deb
+Size: 517836
+SHA256: 436ad3d6339d44297e7c2ba12e1e61bbbd63bf9267e44f5ec6e3f0a2ebb9b47b
+SHA1: c75d9154995df097cb992a581027b0e01d3e0fb9
+MD5sum: 90cbe3e44ee6d2078d8536a11744daac
+Description: Backup Archiving Recovery Open Sourced - director daemon
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The Bareos Director service supervises all the backup, restore, verify and
+ archive operations. It can run as a daemon or as a foreground service which
+ administrators can use to schedule backups and recover files.
+ .
+ This package contains the Bareos Director daemon.
+
+Package: bareos-filedaemon
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 727
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser
+Depends: bareos-common (= 23.1.10-buster), lsb-base (>= 3.2-13), lsof, libc6 (>= 2.14), libgcc1 (>= 1:3.0), libjansson4 (>= 2.0.1), libstdc++6 (>= 7), zlib1g (>= 1:1.1.4)
+Conflicts: bacula-fd
+Replaces: bacula-fd, bareos-universal-client
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-filedaemon_23.1.10-buster_amd64.deb
+Size: 245328
+SHA256: c551df88f1ce4091e0be05888005c271f41a91297a1edca41b04f6360097468e
+SHA1: 4cfc0bc9a60f77994486964ea9d911760ee34971
+MD5sum: 080f9addc87061096e024d74c4a24bb3
+Description: Backup Archiving Recovery Open Sourced - file daemon
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The file daemon has to be installed on the machine to be backed up. It is
+ responsible for providing the file attributes and data when requested by
+ the Director, and also for the file system-dependent part of restoration.
+ .
+ This package contains the Bareos File daemon.
+
+Package: bareos-storage
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 655
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser
+Depends: bareos-common (= 23.1.10-buster), lsb-base (>= 3.2-13), lsof, libc6 (>= 2.14), libgcc1 (>= 1:3.0), libstdc++6 (>= 6)
+Recommends: bareos-tools
+Conflicts: bacula-sd
+Breaks: bareos-storage-tape (<< 14.2.6~)
+Replaces: bacula-sd
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage_23.1.10-buster_amd64.deb
+Size: 213808
+SHA256: db6dc9307af7ca47080f9332e53d71579704816f89a183c79d18b8e2bfb5809b
+SHA1: db61e0c20c118d734a54850d8e6981f4e9c6e3d8
+MD5sum: 50848c4d3ffdac091b09cf464b35a0cc
+Description: Backup Archiving Recovery Open Sourced - storage daemon
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The storage daemon performs the storage and recovery of the file
+ attributes and data to the physical media; in other words, it is
+ responsible for reading and writing the backups.
+ .
+ It runs on the machine which has access to the backup device(s) - usually
+ a tape drive, but alternatively other storage media, such as files.
+
+Package: bareos-storage-dedupable
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 440
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-buster), bareos-storage (= 23.1.10-buster), lsb-base (>= 3.2-13), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libstdc++6 (>= 5.2)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage-dedupable_23.1.10-buster_amd64.deb
+Size: 148816
+SHA256: f706f00e463922b1a69171ff37cfd99e6ea4055adb24411f6e2cd1a3246cb520
+SHA1: 7c779565338b06e75c8a5c97d71310a43c462328
+MD5sum: c94c4257196ac887af2c113cd3543edc
+Description: Backup Archiving Recovery Open Sourced - storage daemon DEDUPABLE backend
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package contains the Storage backend for DEDUPABLE files.
+ This package is only required, when a resource "Archive Device = dedup"
+ should be used by the Bareos Storage Daemon.
+
+Package: bareos-storage-droplet
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 524
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-storage (= 23.1.10-buster), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libjson-c3 (>= 0.10), libssl1.1 (>= 1.1.0), libstdc++6 (>= 5), libxml2 (>= 2.7.4)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage-droplet_23.1.10-buster_amd64.deb
+Size: 182704
+SHA256: e74e3864c96962353c2e6f4aecb38b886b9b9105fcbd33364c9051b7916e2bf5
+SHA1: 9e1174e7f46ebf863943c0753d3120f648da26bc
+MD5sum: 87c4b49be02c7b99797986b6c4b07bd7
+Description: Backup Archiving Recovery Open Sourced - storage daemon droplet backend
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides the droplet backend for the storage daemon.
+
+Package: bareos-storage-fifo
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 178
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-buster), bareos-storage (= 23.1.10-buster), lsb-base (>= 3.2-13), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libstdc++6 (>= 5)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage-fifo_23.1.10-buster_amd64.deb
+Size: 60984
+SHA256: ac7f08cb1fbc8c144bac9929857170f4e3a786bdde9c6964d554ae392a721eef
+SHA1: 3af508725904dc6c8de7759a6a5ee67d3fc45532
+MD5sum: f5a239af33b627ec2d881b9a2eeedb3b
+Description: Backup Archiving Recovery Open Sourced - storage daemon FIFO backend
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package contains the Storage backend for FIFO files.
+ This package is only required, when a resource "Archive Device = fifo"
+ should be used by the Bareos Storage Daemon.
+
+Package: bareos-storage-tape
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 917
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0, adduser
+Depends: bareos-common (= 23.1.10-buster), bareos-storage (= 23.1.10-buster), lsb-base (>= 3.2-13), mtx, libc6 (>= 2.14), libgcc1 (>= 1:3.0), libstdc++6 (>= 5.2)
+Recommends: mt-st
+Suggests: scsitools, sg3-utils
+Breaks: bareos-storage (<< 14.2.6~)
+Replaces: bareos-storage (<< 14.2.6~)
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-storage-tape_23.1.10-buster_amd64.deb
+Size: 247592
+SHA256: f8186cb8bd48a4230902da335e6b574260e269d3fc9a372e170bc55dd3540f54
+SHA1: 29456e7c3ec00c72122cf1b8f383a89e2d3324ff
+MD5sum: 44b72826253aba74ce163bc6afe0b2a6
+Description: Backup Archiving Recovery Open Sourced - storage daemon tape support
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ The storage daemon performs the storage and recovery of the file
+ attributes and data to the physical media; in other words, it is
+ responsible for reading and writing the backups.
+ .
+ It runs on the machine which has access to the backup device(s) - usually
+ a tape drive, but alternatively other storage media, such as files.
+ .
+ This adds the tape specific support files for the storage daemon.
+
+Package: bareos-tools
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 2898
+Pre-Depends: debconf (>= 1.4.30) | debconf-2.0
+Depends: bareos-common (= 23.1.10-buster), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libjansson4 (>= 2.0.1), libssl1.1 (>= 1.1.0), libstdc++6 (>= 7), zlib1g (>= 1:1.1.4)
+Conflicts: bacula-sd, bacula-sd-mysql, bacula-sd-pgsql, bacula-sd-sqlite3
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-tools_23.1.10-buster_amd64.deb
+Size: 465300
+SHA256: 4cce780ec48e865cea5cce6fb4a091d1763938e1a8f5ceb023c5f9973e3ed0fe
+SHA1: d0a24556da8b0540b2a7bcde3ecbfd0eb3b3cb6b
+MD5sum: 5a88ae71893368c2c8b8381eb2928328
+Description: Backup Archiving Recovery Open Sourced - common tools
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides some additional tools, mostly to work directly with
+ Bareos storage volumes.
+
+Package: bareos-traymonitor
+Source: bareos
+Version: 23.1.10-buster
+Architecture: amd64
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 619
+Depends: bareos-common (= 23.1.10-buster), libc6 (>= 2.14), libgcc1 (>= 1:3.0), libjansson4 (>= 2.0.1), libqt5core5a (>= 5.11.0~rc1), libqt5gui5 (>= 5.0.2), libqt5widgets5 (>= 5.0.2), libstdc++6 (>= 5.2)
+Suggests: kde | gnome-desktop-environment
+Conflicts: bacula-traymonitor
+Replaces: bacula-traymonitor
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-traymonitor_23.1.10-buster_amd64.deb
+Size: 208644
+SHA256: c0ed3aabae1b6765810f0170dded2e32db14a747cd45124b879271a1e86b322d
+SHA1: b4a5cb46eb95f5b5cbb5c32d737df377d0cd6264
+MD5sum: 2f3740666dc42c1d60ace25f9bfa2043
+Description: Backup Archiving Recovery Open Sourced - tray monitor
+ Bareos is a set of programs to manage backup, recovery and verification of
+ data across a network of computers of different kinds.
+ .
+ This package provides a tray monitor for the Bareos backup system. It is
+ FreeDesktop-compatible, which means it will work under both KDE and
+ GNOME.
+ .
+ The monitor constantly displays the status of Bareos.
+
+Package: bareos-webui
+Source: bareos
+Version: 23.1.10-buster
+Architecture: all
+Maintainer: Joerg Steffens <joerg.steffens@bareos.com>
+Installed-Size: 23142
+Depends: apache2 | httpd, php-fpm (>= 7.3), php-date, php-intl, php-json, php-curl
+Homepage: http://www.bareos.org/
+Priority: optional
+Section: admin
+Filename: pool/main/b/bareos/bareos-webui_23.1.10-buster_all.deb
+Size: 4119572
+SHA256: 90490c857b4f4f34d22a78dcec34c9c1e131e3a2da696f73a01600e8a6be79ee
+SHA1: 728b8fdfc0473b294ecaf3e284dfa2ccb01dc99c
+MD5sum: 2bfac1dab74e2b97e6ae030d333052c7
+Description: Backup Archiving Recovery Open Sourced - webui
+ This package contains the Bareos WebUI.
+
