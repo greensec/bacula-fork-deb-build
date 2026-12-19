@@ -2,44 +2,44 @@
 Hash: SHA512
 
 Codename: bullseye
-Date: Fri, 18 Dec 2026 23:28:31 UTC
+Date: Sat, 19 Dec 2026 00:06:46 UTC
 Architectures: amd64 arm64
 Components: main
 Description: greensec/bacula-fork-deb-build
 MD5Sum:
- dc5812433d30a9ac5496bfed04a0aff5 41505 main/binary-amd64/Packages
- cb3ce23df9fac1f0c6a3a754686cca5d 7939 main/binary-amd64/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-amd64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-amd64/Packages.gz
  c8a7ecec259dd151e51787e177ff1422 80 main/binary-amd64/Release
- ad7ce6d8b171484a56459a254449a489 37015 main/binary-arm64/Packages
- e42396f25a30d472a61f67e7a5a8ef5f 7327 main/binary-arm64/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-arm64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-arm64/Packages.gz
  dd785320eacc9760d45287a982aedaa2 80 main/binary-arm64/Release
 SHA1:
- e82ad82d67cb1003ab8323d8d0f9294dc3d1375f 41505 main/binary-amd64/Packages
- 26a0d4ffe2c1a26f208d560922c941a9a822a08d 7939 main/binary-amd64/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-amd64/Packages.gz
  6ecbe32ac4e26453096e4d1b31561813d8ef7052 80 main/binary-amd64/Release
- e3152f3c782192dbbbb63916b8914b181f1e80fc 37015 main/binary-arm64/Packages
- 870b8dc6010c766064456d35be23f8ebfc1ae460 7327 main/binary-arm64/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-arm64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-arm64/Packages.gz
  bb968a24519d5a7a32c087ca673d30558f83ec97 80 main/binary-arm64/Release
 SHA256:
- ed2fb91023e10a79c47b683bbe634fab230ef5dafd480824aff1e74120b0204b 41505 main/binary-amd64/Packages
- f4a6c9ea8ccb8e1091bb10aaf19ac50fb046311ea0682fc5fa72d9bd97fa89a5 7939 main/binary-amd64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-amd64/Packages.gz
  084ef64666deb6f4717d923bb0fb38510ac8b1d20eb1446fe10b003809be8b75 80 main/binary-amd64/Release
- b8b8b5c46474056422ad3453c5b15222445b46803aeb3aa8732731b09e62f7df 37015 main/binary-arm64/Packages
- ec362a3345d5ab912e62ad1570c92b9bdf46ea7e69a93f44102c03ac1893d6cd 7327 main/binary-arm64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-arm64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-arm64/Packages.gz
  2fcfdccdf0714452b84f43ce57726101771352df8b734d7cd868dce8b5a3a091 80 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE2ULbBj4dMU0J5fOKN2B/7oh8UgYFAmslwZ8ACgkQN2B/7oh8
-UgYthBAAhPlKTkki+CV/WdzCuN8AsHiwZ9OPrztsn5itBjjibcs/xuYMKLB1I9US
-txkAV3LFq763eF182gow60trZd8USH6DqoJOOT+dc/LmI4sV3tzS0iaHgZlbqqRW
-hARidRLH/ieeDxNpajpP2yZdsPUm9c1ptBo+5dQE3Z7Sl5RP7iu9x7AoNT+PIWc0
-ELa5BY6OY5Ab20tdGpLwYinzDf6oKA+1cbemB8FEzygbEm5s4xLaOshYcPnPeEhf
-9ffIP8nhIipbcQVzmW3S98GMESC/mbofOWTxKg2mfnlsbp9cEQi3Qh0I872lVlNj
-ppZHLu5f3YGU/lOAD3BWhhxDVpKKAm8j8wKPar9UbewYNcZkmfX+Z4I46S7Vab/c
-JfPqjNqZWlyVxK8+OFFThHH5txaHoIp/3rmlvjkoYA0+7qTTPvMBIu2/zYdM3Msb
-J0RlbLPMTEMbyzhJoNs4IlFdrkiVrTcyQ2wm0xz9em+k5d/oXs4CFoClc+bgf30u
-+udRR2JbXD1yYta/hXgbo/h5zbysTWljBUe3rcCsvcLoNZLlbPDpn3lSC7lY6VBR
-YceTe7e8MNO7UaYBoPqSlBBV2MJmVg4Bk66IIGlCad52TGUdk55bzWEbca7wB8jq
-LYjqCZSiWq6Y3l+BM1psDY6/BF/uc+thEUGBrr8JcuLohpTMHBs=
-=+Xbf
+iQIzBAEBCgAdFiEE2ULbBj4dMU0J5fOKN2B/7oh8UgYFAmslypYACgkQN2B/7oh8
+UgZ89hAAzu8OYuUlcYBllvV5N+VjNTOUSzU78rjjCWqsC5Gv2tVw/1ebA2uBCSLh
+ijtRRmXlf0sLgA1bm/pRcvxUVeB18zLLln3DOb90nacAECvUeASvEXNxdXe0bIOF
+z5dDHEzCzQpbDjHZKZNqkCsChD4QfNmj8pSX0hsINsbsphhRmDOVB+J4P74Stylg
+9P8x7Y7O3dKsY2oMtsdzZ8+sl8TxIFVxHQo+B6wkJerJ7CpZ94ksZ1FIrkePwnKR
+dtmYoI8lWbyBGhMts7M3SYILASiAeKK6JITiuXGF7ZoLy+d4oAaP48T3LeB31jJD
+TNDypGE4dPypvXeQ2eokSAxFnCcdd3X4szuBmGtxUU681pV5oj72PVV02yK5NTK0
+SwVbF9f4VD1up7wpa6FJLS9jQu8sIJlW11uHZ5Av4dB8CaQG6+byBTURaB/gkVMg
+x9eVgNpKR/5alg7XquvABHXjK6CbtLqY27RWxiLqGXPqXYtE1FbJAte2pb8ifxPL
+z3YDJ4X5RW2IEnAi43rmJ5y9OYFLcj/w1GLwm3ENx4bc3KhtdN/F1ekf3t0LW5Kg
+KudhAP7v2/FSMiwCnTWYdjqvF5ZGFLKw9So2YVEIz55aGj5ISRKV1Pehg6cyEqge
+7JYpgXZFy28I28JIChxohpUYXDYVZdum1e/RTX4cOR/zB0jJaJY=
+=OSjG
 -----END PGP SIGNATURE-----
