@@ -1,5 +1,5 @@
 Codename: bookworm
-Date: Sat, 19 Dec 2026 00:20:39 UTC
+Date: Sat, 19 Dec 2026 00:21:23 UTC
 Architectures: amd64 arm64
 Components: main
 Description: greensec/bacula-fork-deb-build
@@ -7,20 +7,20 @@ MD5Sum:
  a5140d847a69cccf3b884c43009dbaa2 39979 main/binary-amd64/Packages
  b7a6ed4fe31f54cdbcea775d13a56ff6 7774 main/binary-amd64/Packages.gz
  c8a7ecec259dd151e51787e177ff1422 80 main/binary-amd64/Release
- 75230d1dd3b61233ceb80e8d4ea95868 2919 main/binary-arm64/Packages
- 4f44c4a9f5d653d521d6641035ae0b2c 1031 main/binary-arm64/Packages.gz
+ e47f5a6968eeabb0d3748ce39150d82a 39980 main/binary-arm64/Packages
+ bcb4eed9884d94558914b008e965c01e 7808 main/binary-arm64/Packages.gz
  dd785320eacc9760d45287a982aedaa2 80 main/binary-arm64/Release
 SHA1:
  010db5081942960646c77b4daf7e710a035f5c58 39979 main/binary-amd64/Packages
  c3656ba1e5ee59a7799593aa7e1f9c270341ee8b 7774 main/binary-amd64/Packages.gz
  6ecbe32ac4e26453096e4d1b31561813d8ef7052 80 main/binary-amd64/Release
- bc62083c4c28bfa5fdc7f97e5d86d38c8a4ca4ad 2919 main/binary-arm64/Packages
- 2c5480bedc9e285231f961280a760e3ff6b03f5a 1031 main/binary-arm64/Packages.gz
+ aac00b739eb13c942d2b00b7787855ae600707c3 39980 main/binary-arm64/Packages
+ 82423c5f5d29cf2bb1ed004f85e5a4cfb6aad37a 7808 main/binary-arm64/Packages.gz
  bb968a24519d5a7a32c087ca673d30558f83ec97 80 main/binary-arm64/Release
 SHA256:
  e9978fb2beebd45619e46cd75a2265524e22508d28481af43d8cb159c2bfc58f 39979 main/binary-amd64/Packages
  6e43269530456fe606ab9958a5f7adcc26ef3196e45a32857b615f2298218429 7774 main/binary-amd64/Packages.gz
  084ef64666deb6f4717d923bb0fb38510ac8b1d20eb1446fe10b003809be8b75 80 main/binary-amd64/Release
- f81c4239287b6b6e8ec4cfc274d1514f19dd7cd41ed9bb945fe7f52bf9cc0fbb 2919 main/binary-arm64/Packages
- 101e77435fb58e2b9159cb449ae2552e34383b13dc1ab65d0785e8773a7138c7 1031 main/binary-arm64/Packages.gz
+ 433bc2bc32b6654e404e93afc0b8dbb4f53573e6066fda74dd1524c10e776132 39980 main/binary-arm64/Packages
+ 4481ab5d15897e3b2ec0b6e4a902043e1bb0d26cf286c6bec958253ed4f65f98 7808 main/binary-arm64/Packages.gz
  2fcfdccdf0714452b84f43ce57726101771352df8b734d7cd868dce8b5a3a091 80 main/binary-arm64/Release
